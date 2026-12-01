@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="900" height="400" fill="#ffffff"/>
+  <text x="40" y="42" font-size="20" font-weight="700" fill="#1f2933">Slow cloud server: what drained it and what changed</text>
+  <text x="40" y="66" font-size="13" fill="#5b6472">A budget "burstable" AWS server only runs fast while it has CPU credits. Run out, and Amazon caps its speed.</text>
+
+  <text x="40" y="112" font-size="14" font-weight="700" fill="#c0392b">What was draining the credits</text>
+  <g font-size="13" fill="#1f2933">
+    <rect x="40" y="126" width="390" height="46" rx="8" fill="#fdf6f5" stroke="#e5b3ad"/>
+    <text x="56" y="146" font-weight="600">Remote sessions left open</text>
+    <text x="56" y="163" font-size="12" fill="#3e4c59">Two were still running a week later</text>
+    <rect x="40" y="182" width="390" height="46" rx="8" fill="#fdf6f5" stroke="#e5b3ad"/>
+    <text x="56" y="202" font-weight="600">Creative Cloud running in the background</text>
+    <text x="56" y="219" font-size="12" fill="#3e4c59">Plus an outdated Flash Player</text>
+    <rect x="40" y="238" width="390" height="46" rx="8" fill="#fdf6f5" stroke="#e5b3ad"/>
+    <text x="56" y="258" font-weight="600">Restarts never refilled the credits</text>
+    <text x="56" y="275" font-size="12" fill="#3e4c59">Ran out 5 times in 15 months of CloudWatch data</text>
+  </g>
+
+  <text x="470" y="112" font-size="14" font-weight="700" fill="#2e7d3e">What I changed</text>
+  <g font-size="13" fill="#1f2933">
+    <rect x="470" y="126" width="390" height="46" rx="8" fill="#f4faf4" stroke="#a9d3b0"/>
+    <text x="486" y="146" font-weight="600">Snapshot of the drive first</text>
+    <text x="486" y="163" font-size="12" fill="#3e4c59">So any change could be rolled back</text>
+    <rect x="470" y="182" width="390" height="46" rx="8" fill="#f4faf4" stroke="#a9d3b0"/>
+    <text x="486" y="202" font-weight="600">Idle sessions sign out after 4 hours</text>
+    <text x="486" y="219" font-size="12" fill="#3e4c59">Checked nothing else overrode the setting</text>
+    <rect x="470" y="238" width="390" height="46" rx="8" fill="#f4faf4" stroke="#a9d3b0"/>
+    <text x="486" y="258" font-weight="600">Removed Creative Cloud and Flash</text>
+    <text x="486" y="275" font-size="12" fill="#3e4c59">Kept Acrobat for staff</text>
+  </g>
+
+  <text x="40" y="322" font-size="14" font-weight="700" fill="#1f2933">Server load</text>
+  <text x="40" y="350" font-size="12" fill="#3e4c59">Before</text>
+  <rect x="100" y="337" width="680" height="18" rx="4" fill="#eef0f3"/>
+  <rect x="100" y="337" width="279" height="18" rx="4" fill="#c0392b"/>
+  <text x="390" y="351" font-size="13" font-weight="700" fill="#c0392b">about 41%</text>
+  <text x="40" y="380" font-size="12" fill="#3e4c59">After</text>
+  <rect x="100" y="367" width="680" height="18" rx="4" fill="#eef0f3"/>
+  <rect x="100" y="367" width="58" height="18" rx="4" fill="#3f8f4f"/>
+  <text x="168" y="381" font-size="13" font-weight="700" fill="#3f8f4f">about 8.5%, no bigger server needed</text>
+</svg>
