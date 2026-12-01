@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="900" height="380" fill="#ffffff"/>
+  <text x="450" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2933">Two sign-in rules fighting, replaced by one</text>
+
+  <rect x="20" y="62" width="410" height="296" rx="12" fill="#fdf6f5" stroke="#e5b3ad"/>
+  <text x="225" y="92" text-anchor="middle" font-size="15" font-weight="700" fill="#c0392b">Before</text>
+  <rect x="44" y="110" width="170" height="78" rx="9" fill="#ffffff" stroke="#c07a1f" stroke-width="1.5"/>
+  <text x="129" y="138" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2933">Old per-user MFA</text>
+  <text x="129" y="157" text-anchor="middle" font-size="12" fill="#3e4c59">Still on for</text>
+  <text x="129" y="173" text-anchor="middle" font-size="12" fill="#3e4c59">32 accounts</text>
+  <rect x="236" y="110" width="170" height="78" rx="9" fill="#ffffff" stroke="#c07a1f" stroke-width="1.5"/>
+  <text x="321" y="138" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2933">New Conditional Access</text>
+  <text x="321" y="157" text-anchor="middle" font-size="12" fill="#3e4c59">Approved devices</text>
+  <text x="321" y="173" text-anchor="middle" font-size="12" fill="#3e4c59">on SASE only</text>
+  <g stroke="#c0392b" stroke-width="3" stroke-linecap="round">
+    <line x1="214" y1="140" x2="236" y2="158"/><line x1="236" y1="140" x2="214" y2="158"/>
+  </g>
+  <path d="M225 192 V222" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="64" y="226" width="322" height="110" rx="9" fill="#ffffff" stroke="#c0392b" stroke-width="1.5"/>
+  <g font-size="13" fill="#1f2933">
+    <text x="84" y="254" font-weight="700" fill="#c0392b">What users saw</text>
+    <text x="84" y="278">Endless SharePoint sign-in loops</text>
+    <text x="84" y="300">Pass one check, fail the other</text>
+    <text x="84" y="322">Outside vendors locked out of files</text>
+  </g>
+
+  <path d="M436 210 H452" stroke="#5b6472" stroke-width="2.5"/>
+  <path d="M452 203 L464 210 L452 217 Z" fill="#5b6472"/>
+
+  <rect x="470" y="62" width="410" height="296" rx="12" fill="#f4faf4" stroke="#a9d3b0"/>
+  <text x="675" y="92" text-anchor="middle" font-size="15" font-weight="700" fill="#2e7d3e">After</text>
+  <rect x="540" y="110" width="270" height="62" rx="9" fill="#ffffff" stroke="#3f8f4f" stroke-width="1.5"/>
+  <text x="675" y="136" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">One tenant-wide policy</text>
+  <text x="675" y="156" text-anchor="middle" font-size="12" fill="#3e4c59">Replaces both old rules</text>
+  <g font-size="13" fill="#1f2933">
+    <circle cx="512" cy="208" r="11" fill="#3f8f4f"/><text x="512" y="213" text-anchor="middle" font-weight="700" fill="#fff" font-size="12">1</text>
+    <text x="532" y="213">Tested 24 hours in report-only: 100% success</text>
+    <circle cx="512" cy="246" r="11" fill="#3f8f4f"/><text x="512" y="251" text-anchor="middle" font-weight="700" fill="#fff" font-size="12">2</text>
+    <text x="532" y="251">Moved 31 accounts over with a script</text>
+    <circle cx="512" cy="284" r="11" fill="#3f8f4f"/><text x="512" y="289" text-anchor="middle" font-weight="700" fill="#fff" font-size="12">3</text>
+    <text x="532" y="289">Restored guest vendor access</text>
+    <text x="675" y="334" text-anchor="middle" font-weight="700" fill="#2e7d3e">No lockouts during the switch</text>
+  </g>
+</svg>
