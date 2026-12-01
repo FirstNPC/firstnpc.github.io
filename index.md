@@ -4,9 +4,20 @@ layout: page
 
 # Daniel Youn
 
-Systems Administrator at [Techonsite](https://techonsite.com/managed-it-services-in-los-angeles-about-us/){:target="_blank"}, supporting 40+ small and medium businesses across Microsoft 365, Entra ID, Intune, and on-prem Windows infrastructure. This site collects the projects I've led and the lab work I do to stay sharp on the fundamentals.
+Senior Systems Administrator at [Techonsite](https://techonsite.com/managed-it-services-in-los-angeles-about-us/){:target="_blank"}, promoted twice in two years, supporting 40+ small and medium businesses across Microsoft 365, Entra ID, Intune, and on-prem Windows infrastructure. This site collects the projects I've led and the lab work I do to stay sharp on the fundamentals.
 
-B.S., University of California, Irvine &nbsp;·&nbsp; [CompTIA A+](https://www.certmetrics.com/comptia/public/verification.aspx?code=W825SFV9E86PFFCY){:target="_blank"} &nbsp;·&nbsp; [CompTIA Security+](https://www.certmetrics.com/comptia/public/verification.aspx?code=QVRN3X3W3V60F7G7){:target="_blank"}
+B.S., University of California, Irvine &nbsp;·&nbsp; [CompTIA A+](https://www.certmetrics.com/comptia/public/verification.aspx?code=W825SFV9E86PFFCY){:target="_blank"} &nbsp;·&nbsp; CompTIA Network+ &nbsp;·&nbsp; [CompTIA Security+](https://www.certmetrics.com/comptia/public/verification.aspx?code=QVRN3X3W3V60F7G7){:target="_blank"}
+
+---
+
+## Highlights
+
+- **Onboarded an acquired healthcare office in two months:** rebuilt a spare server (saving over $15,000), built its domain from scratch, and moved computers, patient records, x-rays and email.
+- **Moved 7 healthcare offices onto one cloud phone system** (3CX and Twilio), keeping every number and fixing chronic dropped calls.
+- **Secured remote access at 8 offices:** staff reach only the apps they need, and servers stay hidden from the internet behind SASE.
+- **Caught a Microsoft 365 account takeover the normal logs missed** by tracing a stolen login session in the background sign-in logs.
+- **Cut a cloud server's CPU load from 41% to under 9%** by tracing slowdowns to exhausted AWS CPU credits.
+- **Automated fleet-wide tasks with PowerShell through Syncro RMM:** ransomware sweeps, software rollouts and DNS repairs.
 
 ---
 
@@ -16,11 +27,7 @@ Case studies from production environments. Each writeup covers the problem, the 
 
 - [**The Clean Log and the Smoking Gun**](/projects/post-compromise-remediation/) — Post-compromise investigation of an AiTM (adversary-in-the-middle) account takeover, walking through what the logs did and did not show.
 - [**Failed RAID Drive Replacement & Symbolic Link Setup**](/projects/raid-replacement/) — Dell PowerEdge T340 RAID rebuild combined with a Windows directory junction workaround for hardcoded software paths.
-- **WIP — Network Upgrade** — Switch and routing refresh on a live production network with minimal downtime.
-- **WIP — OnPrem Server to SharePoint Migration** — Decommissioning a file server in favor of SharePoint Online without breaking user workflows.
-- **WIP — Secure App-Restricted Remote Access** — Designing remote access scoped to specific applications rather than full network reach.
-- **WIP — New Office Network and On-Prem AD Setup** — Greenfield build of a small office network and domain controller from cabling up.
-- **WIP — Traditional Phones to VOIP Migration** — Cutover from analog phone service to a hosted VoIP platform.
+- **In progress:** network upgrade, SharePoint migration, secure app-restricted remote access, new office network and AD setup, and VoIP migration write-ups.
 
 ---
 
