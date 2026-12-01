@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="900" height="430" fill="#ffffff"/>
+  <text x="40" y="42" font-size="20" font-weight="700" fill="#1f2933">Mailbox takeover: what the attacker did and what I proved</text>
+
+  <text x="40" y="84" font-size="13" font-weight="700" fill="#c0392b" letter-spacing="1">THE ATTACK (ABOUT THREE WEEKS)</text>
+  <line x1="60" y1="140" x2="840" y2="140" stroke="#e5b3ad" stroke-width="3"/>
+  <g font-size="12" fill="#1f2933" text-anchor="middle">
+    <circle cx="120" cy="140" r="12" fill="#c0392b"/>
+    <text x="120" y="176" font-weight="600" font-size="13">Got in</text>
+    <text x="120" y="194" fill="#3e4c59">104 attacker sign-ins</text>
+    <circle cx="330" cy="140" r="12" fill="#c0392b"/>
+    <text x="330" y="176" font-weight="600" font-size="13">Hid the replies</text>
+    <text x="330" y="194" fill="#3e4c59">Secret inbox delete rule</text>
+    <circle cx="560" cy="140" r="12" fill="#c0392b"/>
+    <text x="560" y="176" font-weight="600" font-size="13">Sent a fake invoice</text>
+    <text x="560" y="194" fill="#3e4c59">$6,650 to a business partner</text>
+    <circle cx="780" cy="140" r="12" fill="#c0392b"/>
+    <text x="780" y="176" font-weight="600" font-size="13">Partner paid</text>
+    <text x="780" y="194" fill="#3e4c59">Before anyone noticed</text>
+  </g>
+
+  <text x="40" y="250" font-size="13" font-weight="700" fill="#2e7d3e" letter-spacing="1">THE INVESTIGATION</text>
+  <g font-size="12" fill="#1f2933">
+    <rect x="40" y="264" width="262" height="64" rx="8" fill="#f4faf4" stroke="#a9d3b0"/>
+    <text x="56" y="288" font-weight="600" font-size="13">Saved the evidence first</text>
+    <text x="56" y="308" fill="#3e4c59">Deleting a rule erases what it did</text>
+    <rect x="319" y="264" width="262" height="64" rx="8" fill="#f4faf4" stroke="#a9d3b0"/>
+    <text x="335" y="288" font-weight="600" font-size="13">Proved exactly 3 fake messages</text>
+    <text x="335" y="308" fill="#3e4c59">Message trace of everything sent</text>
+    <rect x="598" y="264" width="262" height="64" rx="8" fill="#f4faf4" stroke="#a9d3b0"/>
+    <text x="614" y="288" font-weight="600" font-size="13">Flagged a 2nd fake request</text>
+    <text x="614" y="308" fill="#3e4c59">$10,650 ACH, hidden and deleted</text>
+    <rect x="40" y="340" width="262" height="64" rx="8" fill="#f4faf4" stroke="#a9d3b0"/>
+    <text x="56" y="364" font-weight="600" font-size="13">Cleared every other account</text>
+    <text x="56" y="384" fill="#3e4c59">No other mailbox was touched</text>
+    <rect x="319" y="340" width="262" height="64" rx="8" fill="#f4faf4" stroke="#a9d3b0"/>
+    <text x="335" y="364" font-weight="600" font-size="13">Locked 8 dormant mailboxes</text>
+    <text x="335" y="384" fill="#3e4c59">Blocked sign-in on shared accounts</text>
+    <rect x="598" y="340" width="262" height="64" rx="8" fill="#fbf3e6" stroke="#c07a1f"/>
+    <text x="614" y="364" font-weight="600" font-size="13">Root cause: MFA not required</text>
+    <text x="614" y="384" fill="#3e4c59">Registered, but never enforced</text>
+  </g>
+</svg>
