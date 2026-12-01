@@ -7,7 +7,7 @@ permalink: /projects/raid-replacement/
 # Failed RAID Drive Replacement & Symbolic Link Setup Project
 
 ## Overview
-A dental practice client (Anon Dental) was operating on aging SATA storage that needed to be migrated to a new RAID 5 array of SAS drives on their Dell PowerEdge T340 server. The challenge was migrating several terabytes of imaging data without changing the drive path the Gendex imaging software was tied to, and without disrupting the staff's workflow at any of the workstations.
+A healthcare office client was operating on aging SATA storage that needed to be migrated to a new RAID 5 array of SAS drives on their Dell PowerEdge T340 server. The challenge was migrating several terabytes of imaging data without changing the drive path the Gendex imaging software was tied to, and without disrupting the staff's workflow at any of the workstations.
 
 The solution combined a Dell PERC H730P RAID rebuild with a Windows directory junction (`mklink /J`) so the application kept writing to the same `E:\Gendex Images` path while the data physically lived on the new array.
 
@@ -44,7 +44,7 @@ I used a directory junction (`mklink /J`) for the path swap because the Gendex i
 ### 1. Document existing configuration
 Before touching anything I captured baseline state so I had a rollback reference:
 - Disk Management snapshot of all volumes, sizes, and drive letters
-- The exact share configuration on `E:\Gendex Images`: share name, advanced share settings, NTFS and share permissions (Administrators: Full Control; Anon Dental account: Change & Read)
+- The exact share configuration on `E:\Gendex Images`: share name, advanced share settings, NTFS and share permissions (Administrators: Full Control; office service account: Change & Read)
 - The Group Policy drive map that pushed `Y:` to staff workstations pointing at `\\<server>\Gendex Images`
 - Confirmed the Gendex imaging software was working normally end-to-end
 
@@ -150,7 +150,7 @@ With the new volume online, I pre-copied while the practice continued working no
 5. Monitored Event Viewer overnight for any disk, share, or application errors
 
 ## Outcome
-- Anon Dental migrated to a new RAID 5 SAS array with no workflow change for staff
+- The office migrated to a new RAID 5 SAS array with no workflow change for staff
 - The `E:\Gendex Images` path and SMB share name were preserved end-to-end, so no client workstations needed to be touched
 - The after-hours outage was short because the heavy lifting happened during business hours via FreeFileSync
 - `E:\Gendex Images original` was kept as a rollback option until the new array was confirmed stable, then archived and removed to reclaim space
