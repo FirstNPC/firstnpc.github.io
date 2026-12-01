@@ -25,11 +25,15 @@ Moved every office onto one 3CX and Twilio phone system, kept every number, and 
 <a href="/projects/voip-migration/"><img src="/assets/2025-09-28_phone-migration_healthcare-office-c_number-review-sheet-guide.png" alt="Phone number review sheet" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
 </div>
 
-## [Network rack cleanup and upgrade planning](/projects/network-upgrade/)
+## [Network closet upgrade](/projects/network-upgrade/)
 
-Added rack power to a crowded network closet and mapped it for a switch upgrade.
+Cleaned up rack power and planned the move from an old 48-port switch to a UniFi 24-port PoE switch, which a teammate installed.
 
 <div style="display:flex;flex-wrap:wrap;gap:8px">
+<a href="/projects/network-upgrade/"><img src="/assets/2026-06-23_network-upgrade_healthcare-office-a_rack-after-switch-upgrade.jpg" alt="Rack after the switch upgrade" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
+<a href="/projects/network-upgrade/"><img src="/assets/2026_network-upgrade_healthcare-office-a_unifi-device-list.png" alt="UniFi device list" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
+<a href="/projects/network-upgrade/"><img src="/assets/2026_network-upgrade_healthcare-office-a_switch-plan-1u-up.jpg" alt="Plan to move gear up one rack unit" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
+<a href="/projects/network-upgrade/"><img src="/assets/2026_network-upgrade_healthcare-office-a_third-floor-cabinet.jpg" alt="Third-floor network cabinet" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
 <a href="/projects/network-upgrade/"><img src="/assets/2026-06-19_network-upgrade_healthcare-office-a_closet-annotated.jpg" alt="Annotated network closet" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
 <a href="/projects/network-upgrade/"><img src="/assets/2025-08-08_network-upgrade_healthcare-office-a_old-48port-switch-cabling.jpg" alt="Old 48-port switch cabling" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
 <a href="/projects/network-upgrade/"><img src="/assets/2025-08-08_network-upgrade_healthcare-office-a_rack-full-with-firewall.jpg" alt="Full rack with firewall" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
@@ -42,7 +46,7 @@ Added rack power to a crowded network closet and mapped it for a switch upgrade.
 
 ## [Medical office move](/projects/office-move/)
 
-Network and server room setup for a medical practice moving into a new office.
+Planned the network and server room for a medical practice moving offices, and did most of the physical setup and provisioning.
 
 <div style="display:flex;flex-wrap:wrap;gap:8px">
 <a href="/projects/office-move/"><img src="/assets/2025-08-22_new-office_medical-office_old-firewalls-before.jpg" alt="Old firewalls before the move" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
