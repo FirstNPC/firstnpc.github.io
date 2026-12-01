@@ -8,12 +8,13 @@ permalink: /projects/office-move/
 
 **Aug to Sep 2025 · Medical practice**
 
-A medical practice moved its network gear and server into a new server room. Later, a Cisco Meraki firewall and switches were set up alongside the old SonicWall network.
+A medical practice moved its network gear and server into a new server room, then moved off its two SonicWall firewalls onto Cisco Meraki.
 
 ## What I did
 
 **Server room move (Aug 2025)**
 
+- **Mapped the old network by hand** before the move: both SonicWall firewalls, the switches and the ports linking them.
 - **Planned the move** of 3 switches, 2 SonicWall firewalls and the server into the new server room.
 - **Did most of the initial physical setup** of the server room and network gear, and provisioned the network equipment.
 
@@ -28,8 +29,8 @@ A medical practice moved its network gear and server into a new server room. Lat
 ![Old server room rack with the switches and SonicWall highlighted](/assets/2025_new-office_medical-office_old-server-room-before.jpg)
 *The old server room, with the switches and SonicWall to be moved highlighted.*
 
-![Hand-drawn map of the old network](/assets/2025_new-office_medical-office_old-network-map.jpg)
-*A hand-drawn map of the old network: modem, both SonicWalls, the switches and their uplink ports.*
+![Diagram of the old network with separate voice and data firewalls](/assets/2025_new-office_medical-office_old-network-diagram.svg)
+*The old network, redrawn from my onsite sketch: one SonicWall and two PoE switches for the phones, and a second SonicWall for data with the main switches, NAS, server and iDRAC.*
 
 ![Two old firewalls stacked on a shelf](/assets/2025-08-22_new-office_medical-office_old-firewalls-before.jpg)
 *The two old SonicWall firewalls stacked on a shelf.*
