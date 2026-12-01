@@ -8,7 +8,7 @@ permalink: /projects/ransomware-response/
 
 **Oct to Nov 2026 · Manufacturing · Supporting role, owned Microsoft 365 recovery**
 
-Overnight on Oct 28, ransomware encrypted a food manufacturer's 3 servers and about 4,580 files that synced up into OneDrive and SharePoint. The way in was a second firewall that an unknown outside vendor had installed. Nobody had its login, the internet provider couldn't see it, and the owner didn't know it existed. A teammate led the response. I owned the Microsoft 365 recovery and helped clean up users and devices.
+Overnight on Oct 28, ransomware encrypted a food manufacturer's 3 servers and about 4,580 files that synced up into OneDrive and SharePoint. The way in was a second firewall that an unknown outside vendor had installed. It wasn't managed by our team or the internet provider. Nobody had its login, the provider couldn't see it, and the owner didn't know it existed. A teammate led the response. I owned the Microsoft 365 recovery and helped clean up users and devices.
 
 ![How they got in: an unmanaged second firewall led to the servers, then 6 PCs over remote desktop, then encrypted files synced into OneDrive and SharePoint](/assets/ransomware-attack-path.svg)
 
@@ -46,6 +46,7 @@ Overnight on Oct 28, ransomware encrypted a food manufacturer's 3 servers and ab
 - **Why have users restore their own OneDrive?** From the admin side it was file by file. The user's own "Restore your OneDrive" page undoes everything after a chosen point in one go. It only reaches back 30 days, so it had a deadline.
 - **Why not wipe and rebuild right away?** Insurers often require notice first, and wiping destroys evidence. We isolated machines instead.
 - **Why a read-only scan?** During an incident, a script that changes nothing can't make things worse, and it wrote a verdict onto each computer's record so the whole fleet could be sorted in one view.
+- **Whose firewall was it?** Not ours. Our team never managed it and had no login for it. The internet provider at first said we managed it, but it was a separate device put in by an unknown vendor. The fix is a provider work order to retire it and move its guest, office, camera and phone networks onto the provider-managed firewall.
 - **What would have prevented it?** Knowing every firewall on the network and who manages it, a different admin password on each machine, EDR tamper protection turned on, and 24/7 monitoring so open alerts get worked. Since then, tamper protection has been turned on for every client.
 
 ## Result
