@@ -6,7 +6,7 @@ layout: page
 
 Senior Systems Administrator at [Techonsite](https://techonsite.com/managed-it-services-in-los-angeles-about-us/){:target="_blank"}, supporting 40+ small and medium businesses across Microsoft 365, Entra ID, Intune, and on-prem Windows infrastructure. This site collects the projects I've led and the lab work I do to stay sharp on the fundamentals.
 
-B.S., University of California, Irvine &nbsp;·&nbsp; [CompTIA A+](https://www.certmetrics.com/comptia/public/verification.aspx?code=W825SFV9E86PFFCY){:target="_blank"} &nbsp;·&nbsp; CompTIA Network+ &nbsp;·&nbsp; [CompTIA Security+](https://www.certmetrics.com/comptia/public/verification.aspx?code=QVRN3X3W3V60F7G7){:target="_blank"}
+B.S., University of California, Irvine &nbsp;·&nbsp; [CompTIA A+](https://www.certmetrics.com/comptia/public/verification.aspx?code=W825SFV9E86PFFCY){:target="_blank"} &nbsp;·&nbsp; [CompTIA Network+](https://cp.certmetrics.com/CompTIA/en/public/verify/credential/ecca61fd74df41e591fa4d4f706fd5fc){:target="_blank"} &nbsp;·&nbsp; [CompTIA Security+](https://www.certmetrics.com/comptia/public/verification.aspx?code=QVRN3X3W3V60F7G7){:target="_blank"}
 
 ---
 
@@ -23,11 +23,16 @@ B.S., University of California, Irvine &nbsp;·&nbsp; [CompTIA A+](https://www.c
 
 ## Field Projects
 
-Case studies from production environments. Each writeup covers the problem, the constraints, and the decisions behind the fix.
+Work from production environments, with client details removed. Short on time? See the [TLDR](/tldr/) page.
 
-- [**The Clean Log and the Smoking Gun**](/projects/post-compromise-remediation/) — Post-compromise investigation of an AiTM (adversary-in-the-middle) account takeover, walking through what the logs did and did not show.
-- [**Failed RAID Drive Replacement & Symbolic Link Setup**](/projects/raid-replacement/) — Dell PowerEdge T340 RAID rebuild combined with a Windows directory junction workaround for hardcoded software paths.
-- **In progress:** network upgrade, SharePoint migration, secure app-restricted remote access, new office network and AD setup, and VoIP migration write-ups.
+<div style="display:flex;gap:12px;align-items:center;margin:.75em 0"><a href="/projects/office-setup/" style="flex:none"><img src="/assets/2026_raid-rebuild_healthcare-office-b_T440-front.jpg" alt="" style="width:96px;height:72px;object-fit:cover;margin:0"></a><div><a href="/projects/office-setup/"><strong>Onboarded an acquired healthcare office</strong></a><br>Reused a spare server, built a new domain and moved 13 PCs, patient records, x-rays and email.</div></div>
+<div style="display:flex;gap:12px;align-items:center;margin:.75em 0"><a href="/projects/voip-migration/" style="flex:none"><img src="/assets/2025-09-28_phone-migration_healthcare-office-c_phone-boxes-mac-labels.jpg" alt="" style="width:96px;height:72px;object-fit:cover;margin:0"></a><div><a href="/projects/voip-migration/"><strong>Cloud phone system for 7 healthcare offices</strong></a><br>One 3CX and Twilio system, every number kept, dropped calls fixed.</div></div>
+<div style="display:flex;gap:12px;align-items:center;margin:.75em 0"><a href="/projects/raid-replacement/" style="flex:none"><img src="/assets/raid-replacement/04-drive-in-caddy.jpg" alt="" style="width:96px;height:72px;object-fit:cover;margin:0"></a><div><a href="/projects/raid-replacement/"><strong>RAID storage migration with path preservation</strong></a><br>New RAID 5 array on a Dell PowerEdge T340, with a directory junction so the x-ray software never noticed.</div></div>
+<div style="display:flex;gap:12px;align-items:center;margin:.75em 0"><a href="/projects/post-compromise-remediation/" style="flex:none"><img src="/assets/post-compromise-remediation/02-interactive-signins.png" alt="" style="width:96px;height:72px;object-fit:cover;margin:0"></a><div><a href="/projects/post-compromise-remediation/"><strong>The Clean Log and the Smoking Gun</strong></a><br>Investigating an AiTM account takeover: what the logs did and did not show.</div></div>
+<div style="display:flex;gap:12px;align-items:center;margin:.75em 0"><a href="/projects/network-upgrade/" style="flex:none"><img src="/assets/2025-08-08_network-upgrade_healthcare-office-a_pdu-gateway-front.jpg" alt="" style="width:96px;height:72px;object-fit:cover;margin:0"></a><div><a href="/projects/network-upgrade/"><strong>Network rack cleanup and upgrade planning</strong></a><br>Rack power for a crowded network closet, then a map for the switch upgrade.</div></div>
+<div style="display:flex;gap:12px;align-items:center;margin:.75em 0"><a href="/projects/office-move/" style="flex:none"><img src="/assets/2025-08-25_new-office_medical-office_wall-rack-after.jpg" alt="" style="width:96px;height:72px;object-fit:cover;margin:0"></a><div><a href="/projects/office-move/"><strong>Medical office move</strong></a><br>Network and server room setup for a practice moving into a new office.</div></div>
+
+**In progress:** secure remote access and SharePoint migration write-ups.
 
 ---
 
