@@ -19,6 +19,18 @@ A healthcare group with 7 offices bought an 8th that was set up nothing like the
 - **Moved email to a native Microsoft 365 account** on a new domain, with individual accounts and MFA for HIPAA traceability.
 - **Set up cloud backup, locked-down remote access and security agents** on every PC and the server.
 
+## Result
+
+The office now works like the group's other 7: central logins, the group's patient record and x-ray systems, cloud backup, locked-down remote access, and its own Microsoft 365 account. Moving the old mailboxes over with MigrationWiz is still in progress.
+
+## Key decisions
+
+- **Why is a workgroup a problem?** Every PC keeps its own logins, so there are no central password rules, no way to disable a departing user in one place, and no way to push settings. That also makes HIPAA access control much harder.
+- **Why migrate profiles instead of fresh logins?** Joining a domain normally gives each user a blank profile. Migrating kept everyone's desktop, files and app settings, so the switch was nearly invisible to staff.
+- **Why convert patients before x-rays?** X-rays are filed by patient ID, so patients had to exist in the new system first.
+- **Why individual email accounts?** HIPAA needs a record of who did what, and a shared login can't show that.
+- **Why reuse an old server?** It saved over $15,000. The tradeoff was the extra work of researching compatible parts and confirming the operating system was supported.
+
 ## Photo
 
 ![Spare server drive bays, four in use and four empty](/assets/2026_raid-rebuild_healthcare-office-b_T440-drive-bays.jpg)
