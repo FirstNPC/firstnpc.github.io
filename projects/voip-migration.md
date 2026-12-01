@@ -19,6 +19,18 @@ Each office had its own phone carrier, contract and aging phones, and calls kept
 - **Ported numbers from several carriers** with caller ID verification (STIR/SHAKEN) and E911 addresses.
 - **Fixed chronic call quality problems** by hardening DNS, tracing one-way audio with packet captures, enabling traffic shaping, and standardizing on a stable phone firmware after the newest release broke the phones.
 
+## Result
+
+All 7 offices are live on one centrally managed phone system and kept their numbers. The group's newly bought 8th office chose to keep its own phone provider. At one site, the switch also identified about $260 a month in savings.
+
+## Key decisions
+
+- **What caused the dropped calls?** At one site, unreliable DNS (the network's address lookup) broke the phones' connection to the cloud system. Hardening DNS stopped the drops.
+- **Why roll back the firmware?** The newest phone firmware stopped the phones from working, so I standardized the group on an older, stable release.
+- **How do you keep a number when switching?** A number port. It needs the old account's exact details, which is usually the slow part.
+- **What is STIR/SHAKEN?** Caller ID verification, so outgoing calls don't show up as spam.
+- **How did you avoid downtime?** Every phone was set up at one desk first, then swapped onto desks in one pass.
+
 ## Photos
 
 ![New desk phone boxes labeled by desk](/assets/2025-09-28_phone-migration_healthcare-office-c_phone-boxes-mac-labels.jpg)
