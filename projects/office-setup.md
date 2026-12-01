@@ -19,16 +19,10 @@ A healthcare group with 7 offices bought an 8th that was set up nothing like the
 - **Moved email to a native Microsoft 365 account** on a new domain, with individual accounts and MFA for HIPAA traceability.
 - **Set up cloud backup, locked-down remote access and security agents** on every PC and the server.
 
-## Photos
+## Photo
 
-![Dell PowerEdge T440 tower server](/assets/2026_raid-rebuild_healthcare-office-b_T440-front.jpg)
-*The spare Dell PowerEdge T440 before the rebuild.*
-
-![Drive bays with four drives installed and four empty](/assets/2026_raid-rebuild_healthcare-office-b_T440-drive-bays.jpg)
-*Four bays in use and four empty, with room for the new drives.*
-
-![Close-up of the empty drive bays](/assets/2026_raid-rebuild_healthcare-office-b_T440-empty-bays-closeup.jpg)
-*The empty bays the new drives went into.*
+![Spare server drive bays, four in use and four empty](/assets/2026_raid-rebuild_healthcare-office-b_T440-drive-bays.jpg)
+*The spare Dell PowerEdge T440 before the rebuild: four bays in use and four empty, with room for the new drives.*
 
 **Tools:** Windows Server, Active Directory, Group Policy, Dell PERC RAID, Syncro RMM, ForensiT User Profile Wizard, Axcient, Microsoft 365, MigrationWiz
 
