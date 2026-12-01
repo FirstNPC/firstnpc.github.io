@@ -46,10 +46,10 @@ Cleaned up rack power and planned the move from an old 48-port switch to a UniFi
 
 ## [Server room move and Meraki migration](/projects/office-move/)
 
-Planned and did most of the setup for a medical practice's new server room, then installed Cisco Meraki gear alongside the old network, which stayed live.
+Planned and did most of the setup for a medical practice's new server room, then installed the Cisco Meraki gear that replaced its SonicWall firewalls, keeping the old network live until cutover.
 
 <div style="display:flex;flex-wrap:wrap;gap:8px">
-<a href="/projects/office-move/"><img src="/assets/2025_new-office_medical-office_old-network-map.jpg" alt="Hand-drawn map of the old network" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
+<a href="/projects/office-move/"><img src="/assets/2025_new-office_medical-office_old-network-diagram.svg" alt="Diagram of the old network" style="width:180px;height:135px;object-fit:contain;background:#fff;margin:0"></a>
 <a href="/projects/office-move/"><img src="/assets/2025_new-office_medical-office_old-server-room-before.jpg" alt="Old server room before the move" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
 <a href="/projects/office-move/"><img src="/assets/2025_meraki-migration_medical-office_install-plan.jpg" alt="Meraki install plan" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
 <a href="/projects/office-move/"><img src="/assets/2025_meraki-migration_medical-office_rack-after.jpg" alt="Rack after the Meraki install" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
