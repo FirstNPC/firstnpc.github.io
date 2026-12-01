@@ -1,6 +1,6 @@
 title: "Daniel Youn"
 author: "Daniel Youn"
-description: "Daniel Youn — Systems Administrator portfolio. IT projects, networking labs, and certifications."
+description: "Daniel Youn, Senior Systems Administrator. IT projects, networking labs and certifications."
 permalink: /:title/
 lang: "en"
 excerpt_separator: "\n\n\n"
@@ -14,8 +14,8 @@ show_minimal: false
 
 # Menu (icons: https://fontawesome.com/v5/icons/)
 navigation:
-  - {file: "README.md", title: "README"}
-  - {file: "resume.pdf", title: "Resume"}
+  - {file: "README.md", title: "About"}
+  - {title: "Resume", url: "https://www.linkedin.com/in/djyoun/"}
 
 external:
   - {title: Mail, icon: envelope, url: "mailto:danielyoun247@gmail.com"}
