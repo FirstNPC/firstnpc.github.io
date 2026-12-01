@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="900" height="360" fill="#ffffff"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#1f2933">New server vs. reusing a spare</text>
+  <text x="40" y="68" font-size="13" fill="#5b6472">2026 memory shortage: server memory prices roughly doubled, so new servers cost far more</text>
+
+  <!-- bar 1: Dell quote -->
+  <text x="40" y="118" font-size="14" font-weight="600" fill="#1f2933">Dell quote for a new server</text>
+  <rect x="40" y="128" width="700" height="44" rx="6" fill="#c0392b"/>
+  <text x="755" y="158" font-size="20" font-weight="700" fill="#c0392b">$16,986</text>
+
+  <!-- bar 2: reuse -->
+  <text x="40" y="214" font-size="14" font-weight="600" fill="#1f2933">Reused Dell PowerEdge T440</text>
+  <rect x="40" y="224" width="64" height="44" rx="6" fill="#3f8f4f"/>
+  <text x="118" y="254" font-size="20" font-weight="700" fill="#3f8f4f">$1,556</text>
+  <text x="210" y="243" font-size="12" fill="#3e4c59">4 hard drives + drive carriers</text>
+  <text x="210" y="260" font-size="12" fill="#3e4c59">+ Windows Server license</text>
+
+  <!-- savings callout -->
+  <rect x="520" y="206" width="340" height="70" rx="10" fill="#eef7ee" stroke="#3f8f4f" stroke-width="1.5"/>
+  <text x="690" y="236" text-anchor="middle" font-size="22" font-weight="700" fill="#2e7d3e">Saved over $15,000</text>
+  <text x="690" y="258" text-anchor="middle" font-size="12" fill="#3e4c59">about 91% less than buying new</text>
+
+  <!-- steps -->
+  <g font-size="12" fill="#3e4c59">
+    <circle cx="52" cy="318" r="11" fill="#e8f1fb" stroke="#2f6fb5"/>
+    <text x="52" y="322" text-anchor="middle" font-weight="700" fill="#2f6fb5">1</text>
+    <text x="70" y="322">Researched compatible parts</text>
+    <circle cx="272" cy="318" r="11" fill="#e8f1fb" stroke="#2f6fb5"/>
+    <text x="272" y="322" text-anchor="middle" font-weight="700" fill="#2f6fb5">2</text>
+    <text x="290" y="322">Installed the drives</text>
+    <circle cx="452" cy="318" r="11" fill="#e8f1fb" stroke="#2f6fb5"/>
+    <text x="452" y="322" text-anchor="middle" font-weight="700" fill="#2f6fb5">3</text>
+    <text x="470" y="322">Set up RAID on the Dell PERC</text>
+    <circle cx="672" cy="318" r="11" fill="#e8f1fb" stroke="#2f6fb5"/>
+    <text x="672" y="322" text-anchor="middle" font-weight="700" fill="#2f6fb5">4</text>
+    <text x="690" y="322">Confirmed OS support</text>
+  </g>
+</svg>
