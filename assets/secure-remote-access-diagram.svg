@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="900" height="430" fill="#ffffff"/>
+  <text x="450" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2933">How a remote biller reaches the office apps</text>
+  <text x="450" y="54" text-anchor="middle" font-size="13" fill="#5b6472">Only approved traffic gets through. Everyone else never sees the server.</text>
+  <g stroke="#3f8f4f" stroke-width="2.5" fill="none">
+    <line x1="170" y1="170" x2="202" y2="170"/>
+    <line x1="362" y1="170" x2="394" y2="170"/>
+    <line x1="554" y1="170" x2="586" y2="170"/>
+    <path d="M746 150 H762 V112 H776"/>
+    <path d="M746 170 H776"/>
+    <path d="M746 190 H762 V228 H776"/>
+  </g>
+  <g fill="#3f8f4f">
+    <path d="M202 164 L212 170 L202 176 Z"/>
+    <path d="M394 164 L404 170 L394 176 Z"/>
+    <path d="M586 164 L596 170 L586 176 Z"/>
+  </g>
+  <g>
+    <rect x="20" y="120" width="150" height="100" rx="10" fill="#f5f7fa" stroke="#9aa5b1" stroke-width="1.5"/>
+    <text x="95" y="155" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2933">Remote biller</text>
+    <text x="95" y="177" text-anchor="middle" font-size="12" fill="#3e4c59">Home laptop with</text>
+    <text x="95" y="193" text-anchor="middle" font-size="12" fill="#3e4c59">the Todyl agent</text>
+
+    <rect x="212" y="120" width="150" height="100" rx="10" fill="#e8f1fb" stroke="#2f6fb5" stroke-width="1.5"/>
+    <text x="287" y="155" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2933">SASE gateway</text>
+    <text x="287" y="177" text-anchor="middle" font-size="12" fill="#3e4c59">Checks user, device</text>
+    <text x="287" y="193" text-anchor="middle" font-size="12" fill="#3e4c59">and threats</text>
+
+    <rect x="404" y="120" width="150" height="100" rx="10" fill="#e8f1fb" stroke="#2f6fb5" stroke-width="1.5"/>
+    <text x="479" y="150" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2933">Office firewall</text>
+    <text x="479" y="171" text-anchor="middle" font-size="12" fill="#3e4c59">Port 9443 open only</text>
+    <text x="479" y="187" text-anchor="middle" font-size="12" fill="#3e4c59">to SASE addresses</text>
+    <text x="479" y="203" text-anchor="middle" font-size="12" fill="#3e4c59">or one approved IP</text>
+
+    <rect x="596" y="120" width="150" height="100" rx="10" fill="#eef7ee" stroke="#3f8f4f" stroke-width="1.5"/>
+    <text x="671" y="155" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2933">Office server</text>
+    <text x="671" y="177" text-anchor="middle" font-size="12" fill="#3e4c59">TSplus publishes</text>
+    <text x="671" y="193" text-anchor="middle" font-size="12" fill="#3e4c59">single apps</text>
+
+    <rect x="776" y="92" width="114" height="40" rx="8" fill="#fbf3e6" stroke="#c07a1f" stroke-width="1.5"/>
+    <text x="833" y="117" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2933">Patient records</text>
+    <rect x="776" y="150" width="114" height="40" rx="8" fill="#fbf3e6" stroke="#c07a1f" stroke-width="1.5"/>
+    <text x="833" y="175" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2933">X-ray viewer</text>
+    <rect x="776" y="208" width="114" height="40" rx="8" fill="#fbf3e6" stroke="#c07a1f" stroke-width="1.5"/>
+    <text x="833" y="226" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2933">Billing site</text>
+    <text x="833" y="241" text-anchor="middle" font-size="10" fill="#5b6472">locked-down browser</text>
+  </g>
+  <g>
+    <rect x="212" y="300" width="150" height="70" rx="10" fill="#fdecec" stroke="#c0392b" stroke-width="1.5"/>
+    <text x="287" y="330" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Internet scanner</text>
+    <text x="287" y="350" text-anchor="middle" font-size="12" fill="#3e4c59">or unknown address</text>
+    <path d="M362 335 H440 V228" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+    <g stroke="#c0392b" stroke-width="4" stroke-linecap="round">
+      <line x1="430" y1="238" x2="450" y2="258"/>
+      <line x1="450" y1="238" x2="430" y2="258"/>
+    </g>
+    <text x="462" y="254" font-size="12" font-weight="700" fill="#c0392b">Dropped</text>
+  </g>
+  <g font-size="11" fill="#3e4c59">
+    <text x="20" y="405">Standard session build: published apps only, no file transfer to the home PC, no Explorer, and a browser that opens only the billing site.</text>
+  </g>
+</svg>
