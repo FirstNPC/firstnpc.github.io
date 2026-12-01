@@ -4,7 +4,7 @@ layout: page
 
 # Daniel Youn
 
-Senior Systems Administrator at [Techonsite](https://techonsite.com/managed-it-services-in-los-angeles-about-us/){:target="_blank"}, promoted twice in two years, supporting 40+ small and medium businesses across Microsoft 365, Entra ID, Intune, and on-prem Windows infrastructure. This site collects the projects I've led and the lab work I do to stay sharp on the fundamentals.
+Senior Systems Administrator at [Techonsite](https://techonsite.com/managed-it-services-in-los-angeles-about-us/){:target="_blank"}, supporting 40+ small and medium businesses across Microsoft 365, Entra ID, Intune, and on-prem Windows infrastructure. This site collects the projects I've led and the lab work I do to stay sharp on the fundamentals.
 
 B.S., University of California, Irvine &nbsp;·&nbsp; [CompTIA A+](https://www.certmetrics.com/comptia/public/verification.aspx?code=W825SFV9E86PFFCY){:target="_blank"} &nbsp;·&nbsp; CompTIA Network+ &nbsp;·&nbsp; [CompTIA Security+](https://www.certmetrics.com/comptia/public/verification.aspx?code=QVRN3X3W3V60F7G7){:target="_blank"}
 
