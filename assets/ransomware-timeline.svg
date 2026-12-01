@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 588" width="900" height="588" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="900" height="588" fill="#ffffff"/>
+<text x="40" y="40" font-size="20" font-weight="700" fill="#1f2933">Ransomware timeline: weeks of quiet access, then one night</text>
+<g font-size="12" fill="#3e4c59">
+<circle cx="46" cy="70" r="6" fill="#c0392b"/><text x="58" y="74">Attacker</text>
+<circle cx="136" cy="70" r="6" fill="#2e7d3e"/><text x="148" y="74">Team response</text>
+<circle cx="266" cy="70" r="6" fill="#2f6fb5"/><text x="278" y="74">My part</text>
+<circle cx="350" cy="70" r="6" fill="#7b8794"/><text x="362" y="74">Reported by staff</text></g>
+<line x1="215" y1="104" x2="215" y2="536" stroke="#d9dee4" stroke-width="2"/>
+<text x="200" y="124" text-anchor="end" font-size="12" font-weight="600" fill="#1f2933">Sep 18</text>
+<circle cx="215" cy="120" r="7" fill="#c0392b"/>
+<text x="238" y="124" font-size="13" fill="#1f2933">Failed admin logons start showing up from the gateway address</text>
+<text x="200" y="156" text-anchor="end" font-size="12" font-weight="600" fill="#1f2933">Oct 8 to 14</text>
+<circle cx="215" cy="152" r="7" fill="#c0392b"/>
+<text x="238" y="156" font-size="13" fill="#1f2933">Quiet recon on servers and a PC using stolen admin accounts</text>
+<text x="200" y="188" text-anchor="end" font-size="12" font-weight="600" fill="#1f2933">Oct 26</text>
+<circle cx="215" cy="184" r="7" fill="#c0392b"/>
+<text x="238" y="188" font-size="13" fill="#1f2933">About 3,700 files pulled down to one PC (possible data theft)</text>
+<line x1="40" y1="199" x2="860" y2="199" stroke="#f0d5d1" stroke-dasharray="4 4"/>
+<text x="200" y="220" text-anchor="end" font-size="12" font-weight="600" fill="#1f2933">Oct 28, 1:22 to 3:12 AM</text>
+<circle cx="215" cy="216" r="7" fill="#c0392b"/>
+<text x="238" y="220" font-size="13" fill="#1f2933">Attacker remotes from server to server, then into a PC</text>
+<text x="200" y="252" text-anchor="end" font-size="12" font-weight="600" fill="#1f2933">3:49 to 4:08 AM</text>
+<circle cx="215" cy="248" r="7" fill="#c0392b"/>
+<text x="238" y="252" font-size="13" fill="#1f2933">Shared admin account hops into 6 PCs and stops the EDR on each</text>
+<text x="200" y="284" text-anchor="end" font-size="12" font-weight="600" fill="#1f2933">4:02 to 4:26 AM</text>
+<circle cx="215" cy="280" r="7" fill="#c0392b"/>
+<text x="238" y="284" font-size="13" fill="#1f2933">About 4,580 files encrypted and synced into OneDrive and SharePoint</text>
+<text x="200" y="316" text-anchor="end" font-size="12" font-weight="600" fill="#1f2933">4:19 to 4:21 AM</text>
+<circle cx="215" cy="312" r="7" fill="#c0392b"/>
+<text x="238" y="316" font-size="13" fill="#1f2933">All 3 servers go offline</text>
+<text x="200" y="348" text-anchor="end" font-size="12" font-weight="600" fill="#1f2933">6:23 AM</text>
+<circle cx="215" cy="344" r="7" fill="#7b8794"/>
+<text x="238" y="348" font-size="13" fill="#1f2933">Staff report they can't open their SharePoint files</text>
+<text x="200" y="380" text-anchor="end" font-size="12" font-weight="600" fill="#1f2933">8:24 to 8:53 AM</text>
+<circle cx="215" cy="376" r="7" fill="#2e7d3e"/>
+<text x="238" y="380" font-size="13" fill="#1f2933">Accounts blocked, PCs isolated, EDR tamper protection turned on</text>
+<rect x="228" y="394" width="632" height="26" rx="6" fill="#e8f1fb"/>
+<text x="200" y="412" text-anchor="end" font-size="12" font-weight="600" fill="#1f2933">2:53 PM</text>
+<circle cx="215" cy="408" r="7" fill="#2f6fb5"/>
+<text x="238" y="412" font-size="13" fill="#1f2933">Production file library restored to before the attack</text>
+<text x="200" y="444" text-anchor="end" font-size="12" font-weight="600" fill="#1f2933">Following days</text>
+<circle cx="215" cy="440" r="7" fill="#2e7d3e"/>
+<text x="238" y="444" font-size="13" fill="#1f2933">Root cause: a second firewall nobody managed. Stopgap firewall bought</text>
+<rect x="228" y="458" width="632" height="26" rx="6" fill="#e8f1fb"/>
+<text x="200" y="476" text-anchor="end" font-size="12" font-weight="600" fill="#1f2933">Nov 4 onward</text>
+<circle cx="215" cy="472" r="7" fill="#2f6fb5"/>
+<text x="238" y="476" font-size="13" fill="#1f2933">OneDrive restores, run with each affected user</text>
+<rect x="228" y="490" width="632" height="26" rx="6" fill="#e8f1fb"/>
+<text x="200" y="508" text-anchor="end" font-size="12" font-weight="600" fill="#1f2933">Nov 11</text>
+<circle cx="215" cy="504" r="7" fill="#2f6fb5"/>
+<text x="238" y="508" font-size="13" fill="#1f2933">Extortion emails to management; sender domains blocked</text>
+<text x="200" y="540" text-anchor="end" font-size="12" font-weight="600" fill="#1f2933">Nov 16</text>
+<circle cx="215" cy="536" r="7" fill="#c0392b"/>
+<text x="238" y="540" font-size="13" fill="#1f2933">Stolen data shows up on the attackers' leak site</text>
+</svg>
