@@ -12,12 +12,12 @@ B.S., University of California, Irvine &nbsp;·&nbsp; [CompTIA A+](https://www.c
 
 ## Highlights
 
-- **Onboarded an acquired healthcare office in two months:** rebuilt a spare server (saving over $15,000), built its domain from scratch, and moved computers, patient records, x-rays and email.
-- **Moved 7 healthcare offices onto one cloud phone system** (3CX and Twilio), keeping every number and fixing chronic dropped calls.
+- [**Onboarded an acquired healthcare office in two months:**](/projects/office-setup/) rebuilt a spare server (saving over $15,000), built its domain from scratch, and moved computers, patient records, x-rays and email.
+- [**Moved 7 healthcare offices onto one cloud phone system**](/projects/voip-migration/) (3CX and Twilio), keeping every number and fixing chronic dropped calls.
 - **Secured remote access at 8 offices:** staff reach only the apps they need, and servers stay hidden from the internet behind SASE.
-- **Caught a Microsoft 365 account takeover the normal logs missed** by tracing a stolen login session in the background sign-in logs.
-- **Cut a cloud server's CPU load from 41% to under 9%** by tracing slowdowns to exhausted AWS CPU credits.
-- **Automated fleet-wide tasks with PowerShell through Syncro RMM:** ransomware sweeps, software rollouts and DNS repairs.
+- [**Caught a Microsoft 365 account takeover the normal logs missed**](/projects/post-compromise-remediation/) by tracing a stolen login session in the background sign-in logs.
+- [**Cut a cloud server's CPU load from 41% to under 9%**](/projects/aws-server-performance/) by tracing slowdowns to exhausted AWS CPU credits.
+- [**Automated fleet-wide tasks with PowerShell through Syncro RMM:**](/projects/automation/) ransomware sweeps, software rollouts and DNS repairs.
 
 ---
 
