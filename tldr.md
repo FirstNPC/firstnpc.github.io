@@ -44,11 +44,15 @@ Cleaned up rack power and planned the move from an old 48-port switch to a UniFi
 <a href="/projects/network-upgrade/"><img src="/assets/2025-08-08_network-upgrade_healthcare-office-a_gateway-patch-panel.jpg" alt="Gateway and patch panel" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
 </div>
 
-## [Medical office move](/projects/office-move/)
+## [Server room move and Meraki migration](/projects/office-move/)
 
-Planned the network and server room for a medical practice moving offices, and did most of the physical setup and provisioning.
+Planned and did most of the setup for a medical practice's new server room, then installed Cisco Meraki gear alongside the old network, which stayed live.
 
 <div style="display:flex;flex-wrap:wrap;gap:8px">
+<a href="/projects/office-move/"><img src="/assets/2025_new-office_medical-office_old-network-map.jpg" alt="Hand-drawn map of the old network" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
+<a href="/projects/office-move/"><img src="/assets/2025_new-office_medical-office_old-server-room-before.jpg" alt="Old server room before the move" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
+<a href="/projects/office-move/"><img src="/assets/2025_meraki-migration_medical-office_install-plan.jpg" alt="Meraki install plan" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
+<a href="/projects/office-move/"><img src="/assets/2025_meraki-migration_medical-office_rack-after.jpg" alt="Rack after the Meraki install" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
 <a href="/projects/office-move/"><img src="/assets/2025-08-22_new-office_medical-office_old-firewalls-before.jpg" alt="Old firewalls before the move" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
 <a href="/projects/office-move/"><img src="/assets/2025-08-22_new-office_medical-office_new-rack-assembly.jpg" alt="New rack being assembled" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
 <a href="/projects/office-move/"><img src="/assets/2025-08-25_new-office_medical-office_server-room-after.jpg" alt="Finished server room" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
