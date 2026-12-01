@@ -75,4 +75,15 @@ Proved a stolen login session from the background sign-in logs, then closed ever
 <a href="/projects/post-compromise-remediation/"><img src="/assets/post-compromise-remediation/02-interactive-signins.png" alt="Sign-in log review" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
 </div>
 
+## More projects
+
+- **[Slow cloud server, small law firm](/projects/aws-server-performance/):** Traced an AWS server's slowdowns to used-up CPU credits and cut its load from about 41% to 8.5% without a bigger server.
+- **[File server to SharePoint migrations](/projects/sharepoint-migration/):** Moved a finance office and a 3-office moving company off old file servers onto SharePoint, with a file-name cleanup script and short cutovers.
+- **[Conditional Access fix, market research firm](/projects/conditional-access/):** Found two clashing sign-in rules behind an endless login loop and moved 31 accounts to one policy with no lockouts.
+- **[Onsite network builds and fast recoveries](/projects/onsite-network-builds/):** Rebuilt a rental branch network, brought a law firm's new office online in a day, and got two businesses back online after outages.
+- **[Ransomware response, food manufacturer](/projects/ransomware-response/):** Owned the Microsoft 365 recovery and a read-only fleet sweep that flagged 17 devices, in a supporting role.
+- **[Business email compromise investigations](/projects/email-compromise/):** Proved a three-week mailbox takeover sent exactly three fake messages, and found the root cause.
+- **[Scripts and tooling](/projects/automation/):** About 10 Syncro PowerShell scripts plus a Microsoft 365 license cleanup toolkit used at three clients.
+- **[Backup and recovery](/projects/backup-recovery/):** Fixed failing backups and recovered 2018 email from a 2022 backup archive.
+
 [Back to home](/)
