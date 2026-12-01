@@ -23,7 +23,10 @@ B.S., University of California, Irvine &nbsp;·&nbsp; [CompTIA A+](https://www.c
 
 ## Field Projects
 
-Work from production environments across healthcare, legal, finance, manufacturing and other small businesses, with client details removed. Short on time? See the [TLDR](/tldr/) page.
+Work from production environments across healthcare, legal, finance, manufacturing and other small businesses, with client details removed.
+
+[Short on time? See every project at a glance](/tldr/)
+{:.button}
 
 ### Infrastructure and networking
 
