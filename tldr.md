@@ -21,6 +21,7 @@ Senior Systems Administrator. Every project at a glance: click a card for the fu
 ## Security and incident response
 
 <div class="cards">
+<a class="card" href="/projects/secure-remote-access/"><span class="card-label" style="background:#fbf3e6;color:#a8650f">Access</span><span class="card-body"><span class="card-title">Secure remote access, 8 offices</span><span class="card-text">Remote billers get only their apps through SASE, and the servers stay invisible to the internet.</span></span></a>
 <a class="card" href="/projects/post-compromise-remediation/"><img src="/assets/post-compromise-remediation/02-interactive-signins.png" alt=""><span class="card-body"><span class="card-title">AiTM account takeover</span><span class="card-text">Proved a stolen login session from the background sign-in logs, then closed every way back in.</span></span></a>
 <a class="card" href="/projects/ransomware-response/"><span class="card-label" style="background:#fbf3e6;color:#a8650f">Incident</span><span class="card-body"><span class="card-title">Ransomware response</span><span class="card-text">Owned the Microsoft 365 recovery and a read-only fleet sweep that flagged 17 devices.</span></span></a>
 <a class="card" href="/projects/email-compromise/"><span class="card-label" style="background:#fbf3e6;color:#a8650f">Email</span><span class="card-body"><span class="card-title">Email compromise investigations</span><span class="card-text">Proved a three-week mailbox takeover sent exactly three fake messages, and found the root cause.</span></span></a>
