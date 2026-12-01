@@ -10,6 +10,12 @@ permalink: /projects/office-move/
 
 Network and server room setup for a medical practice moving into a new office.
 
+## What I did
+
+- **Planned the setup** for the new office's network and server room.
+- **Did most of the initial physical setup** of the server room and network gear.
+- **Provisioned the network equipment** for the new office.
+
 ## Photos
 
 ![Two old firewalls stacked on a shelf](/assets/2025-08-22_new-office_medical-office_old-firewalls-before.jpg)
