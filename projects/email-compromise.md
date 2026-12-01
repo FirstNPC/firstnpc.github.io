@@ -8,6 +8,8 @@ permalink: /projects/email-compromise/
 
 **2026 · Led the main case**
 
+![Timeline of the mailbox takeover and the six findings of the investigation](/assets/bec-timeline.svg)
+
 ## The problem
 
 A scammer got into a real employee's Microsoft 365 mailbox and sent a fake $6,650 invoice to a business partner, hiding the replies with a secret inbox rule. The partner paid it before anyone noticed.
