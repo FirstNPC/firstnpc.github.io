@@ -24,6 +24,16 @@ A medical practice moved its network gear and server into a new server room, the
 - **Installed the Meraki gear:** the MX95 firewall and two Meraki switches, cabled from the firewall to the switches.
 - **Brought the second switch online** with a teammate who configured the Meraki network remotely: checked power, swapped cables, tried other ports and power-cycled it until it appeared.
 
+## Result
+
+The practice moved fully off its two SonicWall firewalls onto the Meraki MX95 and Meraki switches.
+
+## Key decisions
+
+- **Why split the internet line?** So the old SonicWall network kept running while the Meraki firewall was set up on its own connection. Staff weren't cut off while the new system was being configured.
+- **Why connect each switch straight to the firewall?** A teammate asked for each switch to link directly to the MX95 instead of daisy-chaining switch to switch, which avoids one switch depending on the other.
+- **Why map the old network first?** The old setup had two firewalls running side by side, one for phones and one for data. Knowing which port fed what made it possible to plan the move without surprises.
+
 ## Before the move
 
 ![Old server room rack with the switches and SonicWall highlighted](/assets/2025_new-office_medical-office_old-server-room-before.jpg)
