@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="900" height="560" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2933">Old network before the move</text>
+  <text x="450" y="56" text-anchor="middle" font-size="13" fill="#5b6472">Two separate firewalls: one for the phones, one for data</text>
+  <text x="190" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#7b8794" letter-spacing="1.5">VOICE</text>
+  <text x="520" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#7b8794" letter-spacing="1.5">DATA</text>
+  <g stroke="#5b6472" stroke-width="2" fill="none">
+    <line x1="190" y1="152" x2="190" y2="196"/>
+    <line x1="190" y1="256" x2="190" y2="316"/>
+    <line x1="190" y1="376" x2="190" y2="436"/>
+    <line x1="520" y1="152" x2="520" y2="196"/>
+    <line x1="520" y1="256" x2="520" y2="316"/>
+    <line x1="520" y1="376" x2="520" y2="436"/>
+    <path d="M630 210 H700 V160 H720"/>
+    <path d="M630 226 H720"/>
+    <path d="M630 242 H700 V292 H720"/>
+  </g>
+  <g font-size="11" fill="#3e4c59">
+    <text x="200" y="179">WAN</text>
+    <text x="200" y="283">LAN to port 24</text>
+    <text x="200" y="403">port 23 to port 24</text>
+    <text x="530" y="179">WAN</text>
+    <text x="530" y="283">LAN to port 48</text>
+    <text x="530" y="403">port 47 to port 48</text>
+    <text x="664" y="204">X2</text>
+    <text x="664" y="221">X3</text>
+    <text x="664" y="257">X4</text>
+  </g>
+  <g>
+    <rect x="80" y="104" width="220" height="48" rx="8" fill="#f5f7fa" stroke="#9aa5b1" stroke-width="1.5"/>
+    <text x="190" y="133" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2933">Cable modem</text>
+
+    <rect x="80" y="196" width="220" height="60" rx="8" fill="#e8f1fb" stroke="#2f6fb5" stroke-width="1.5"/>
+    <text x="190" y="222" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2933">SonicWall TZ215</text>
+    <text x="190" y="242" text-anchor="middle" font-size="12" fill="#3e4c59">Firewall</text>
+
+    <rect x="80" y="316" width="220" height="60" rx="8" fill="#eef7ee" stroke="#3f8f4f" stroke-width="1.5"/>
+    <text x="190" y="342" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2933">Netgear GS728TP</text>
+    <text x="190" y="362" text-anchor="middle" font-size="12" fill="#3e4c59">PoE switch, voice phones</text>
+
+    <rect x="80" y="436" width="220" height="60" rx="8" fill="#eef7ee" stroke="#3f8f4f" stroke-width="1.5"/>
+    <text x="190" y="462" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2933">Netgear GS728TP</text>
+    <text x="190" y="482" text-anchor="middle" font-size="12" fill="#3e4c59">PoE switch, voice only</text>
+  </g>
+  <g>
+    <rect x="410" y="104" width="220" height="48" rx="8" fill="#f5f7fa" stroke="#9aa5b1" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <text x="520" y="126" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Patch panel port 147</text>
+    <text x="520" y="143" text-anchor="middle" font-size="11" fill="#5b6472">Upstream link, possibly fiber</text>
+
+    <rect x="410" y="196" width="220" height="60" rx="8" fill="#e8f1fb" stroke="#2f6fb5" stroke-width="1.5"/>
+    <text x="520" y="222" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2933">SonicWall TZ400</text>
+    <text x="520" y="242" text-anchor="middle" font-size="12" fill="#3e4c59">Firewall</text>
+
+    <rect x="410" y="316" width="220" height="60" rx="8" fill="#eef7ee" stroke="#3f8f4f" stroke-width="1.5"/>
+    <text x="520" y="342" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2933">Netgear GS752TXS</text>
+    <text x="520" y="362" text-anchor="middle" font-size="12" fill="#3e4c59">48-port switch</text>
+
+    <rect x="410" y="436" width="220" height="60" rx="8" fill="#eef7ee" stroke="#3f8f4f" stroke-width="1.5"/>
+    <text x="520" y="462" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2933">Netgear GS752TXS</text>
+    <text x="520" y="482" text-anchor="middle" font-size="12" fill="#3e4c59">48-port switch</text>
+
+    <rect x="720" y="140" width="150" height="40" rx="8" fill="#fbf3e6" stroke="#c07a1f" stroke-width="1.5"/>
+    <text x="795" y="158" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2933">NAS</text>
+    <text x="795" y="173" text-anchor="middle" font-size="11" fill="#5b6472">to be retired</text>
+
+    <rect x="720" y="206" width="150" height="40" rx="8" fill="#fbf3e6" stroke="#c07a1f" stroke-width="1.5"/>
+    <text x="795" y="231" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2933">Server</text>
+
+    <rect x="720" y="272" width="150" height="40" rx="8" fill="#fbf3e6" stroke="#c07a1f" stroke-width="1.5"/>
+    <text x="795" y="290" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2933">iDRAC</text>
+    <text x="795" y="305" text-anchor="middle" font-size="11" fill="#5b6472">server management</text>
+  </g>
+  <g font-size="11" fill="#3e4c59">
+    <rect x="80" y="522" width="14" height="14" rx="3" fill="#e8f1fb" stroke="#2f6fb5"/>
+    <text x="100" y="533">Firewall</text>
+    <rect x="170" y="522" width="14" height="14" rx="3" fill="#eef7ee" stroke="#3f8f4f"/>
+    <text x="190" y="533">Switch</text>
+    <rect x="250" y="522" width="14" height="14" rx="3" fill="#fbf3e6" stroke="#c07a1f"/>
+    <text x="270" y="533">Server and storage</text>
+    <text x="870" y="533" text-anchor="end" fill="#7b8794">Drawn from an onsite sketch</text>
+  </g>
+</svg>
