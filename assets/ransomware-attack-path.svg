@@ -10,12 +10,13 @@
 <text x="335" y="116" font-weight="700" font-size="13">Firewall 1: managed by the ISP</text>
 <text x="335" y="136" fill="#3e4c59">Only handled access points and switches</text>
 <text x="335" y="154" fill="#3e4c59">ISP saw nothing on its side</text>
-<rect x="210" y="200" width="250" height="118" rx="8" fill="#fdf0ee" stroke="#c0392b" stroke-width="2"/>
+<rect x="210" y="200" width="250" height="136" rx="8" fill="#fdf0ee" stroke="#c0392b" stroke-width="2"/>
 <text x="335" y="224" font-weight="700" font-size="13" fill="#c0392b">Firewall 2: unmanaged</text>
 <text x="335" y="244" fill="#3e4c59">Set up by an unknown outside vendor</text>
 <text x="335" y="262" fill="#3e4c59">No login, no backup of its settings</text>
 <text x="335" y="280" fill="#3e4c59">The owner didn't know it existed</text>
 <text x="335" y="298" fill="#3e4c59">Carried guest, office, camera, phones</text>
+<text x="335" y="318" font-weight="600" fill="#c0392b">Not managed by our team or the ISP</text>
 <rect x="520" y="200" width="150" height="60" rx="8" fill="#ffffff" stroke="#c0392b" stroke-width="1.5"/>
 <text x="595" y="225" font-weight="600" font-size="13">3 servers</text><text x="595" y="244" fill="#3e4c59">Attacker's foothold</text>
 <rect x="520" y="290" width="150" height="60" rx="8" fill="#ffffff" stroke="#c0392b" stroke-width="1.5"/>
