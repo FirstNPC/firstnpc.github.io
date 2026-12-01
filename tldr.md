@@ -13,9 +13,7 @@ Senior Systems Administrator. The short version of my field work: one line and t
 Reused a spare server (saving over $15,000), built a new domain from scratch, and moved 13 PCs, patient records, x-rays and email in about two months.
 
 <div style="display:flex;flex-wrap:wrap;gap:8px">
-<a href="/projects/office-setup/"><img src="/assets/2026_raid-rebuild_healthcare-office-b_T440-front.jpg" alt="Spare Dell PowerEdge T440 server" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
-<a href="/projects/office-setup/"><img src="/assets/2026_raid-rebuild_healthcare-office-b_T440-drive-bays.jpg" alt="Server drive bays, four in use and four empty" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
-<a href="/projects/office-setup/"><img src="/assets/2026_raid-rebuild_healthcare-office-b_T440-empty-bays-closeup.jpg" alt="Empty drive bays close-up" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
+<a href="/projects/office-setup/"><img src="/assets/2026_raid-rebuild_healthcare-office-b_T440-drive-bays.jpg" alt="Spare server drive bays, four in use and four empty" style="width:180px;height:135px;object-fit:cover;margin:0"></a>
 </div>
 
 ## [Cloud phone system for 7 healthcare offices](/projects/voip-migration/)
