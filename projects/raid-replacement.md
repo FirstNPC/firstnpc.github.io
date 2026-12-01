@@ -7,7 +7,7 @@ permalink: /projects/raid-replacement/
 # Failed RAID Drive Replacement & Symbolic Link Setup Project
 
 ## Overview
-A dental practice client (Anon Dental) was operating on aging SATA storage that needed to be migrated to a new RAID 5 array of SAS drives on their Dell PowerEdge T340 server. The challenge was migrating roughly [X TB] of imaging data without changing the drive path the Gendex imaging software was tied to, and without disrupting the staff's workflow at any of the workstations.
+A dental practice client (Anon Dental) was operating on aging SATA storage that needed to be migrated to a new RAID 5 array of SAS drives on their Dell PowerEdge T340 server. The challenge was migrating several terabytes of imaging data without changing the drive path the Gendex imaging software was tied to, and without disrupting the staff's workflow at any of the workstations.
 
 The solution combined a Dell PERC H730P RAID rebuild with a Windows directory junction (`mklink /J`) so the application kept writing to the same `E:\Gendex Images` path while the data physically lived on the new array.
 
@@ -15,7 +15,7 @@ The solution combined a Dell PERC H730P RAID rebuild with a Windows directory ju
 
 ![Server closet overview showing rack, tower servers, and cabling](/assets/raid-replacement/00-server-room.jpg)
 
-- Dell PowerEdge T340 server, Windows Server [version]
+- Dell PowerEdge T340 server, Windows Server
 - Dell PERC H730P Adapter RAID controller
 - Existing storage: SATA-based RAID 5 virtual disk hosting `E:\Gendex Images`
 - New hardware: 4 x 1.2TB Dell SAS drives (added to empty bays)
@@ -129,7 +129,11 @@ With the new volume online, I pre-copied while the practice continued working no
 4. Renamed the original folder to `E:\Gendex Images original` (kept it as a fallback rather than deleting)
 5. Opened Command Prompt as Administrator and created the junction:
 
-This made `E:\Gendex Images` a transparent pointer to `D:\Gendex Images`. Anything the Gendex software or the share wrote to `E:\Gendex Images` now physically landed on the new RAID 5 array.
+   ```cmd
+   mklink /J "E:\Gendex Images" "D:\Gendex Images"
+   ```
+
+   This made `E:\Gendex Images` a transparent pointer to `D:\Gendex Images`. Anything the Gendex software or the share wrote to `E:\Gendex Images` now physically landed on the new RAID 5 array.
 6. Recreated the SMB share on the new `E:\Gendex Images` (junction) with the exact share name and permissions captured in step 1
 
 ### 6. Verification
@@ -148,8 +152,8 @@ This made `E:\Gendex Images` a transparent pointer to `D:\Gendex Images`. Anythi
 ## Outcome
 - Anon Dental migrated to a new RAID 5 SAS array with no workflow change for staff
 - The `E:\Gendex Images` path and SMB share name were preserved end-to-end, so no client workstations needed to be touched
-- After-hours cutover took roughly [XX] minutes of actual outage; the heavy lifting happened during business hours via FreeFileSync
-- `E:\Gendex Images original` was kept as a rollback option for [X weeks] before being archived and removed to reclaim space
+- The after-hours outage was short because the heavy lifting happened during business hours via FreeFileSync
+- `E:\Gendex Images original` was kept as a rollback option until the new array was confirmed stable, then archived and removed to reclaim space
 
 ## Lessons learned
 - Pre-staging with FreeFileSync during normal hours is what kept the actual outage short. Doing the full copy during the cutover window would have stretched it from minutes to hours.
