@@ -39,6 +39,13 @@ img
   border-radius: 4px
   max-width: 100%
 
+// Keep phone photos from filling the screen; screenshots stay full width
+img[src$=".jpg"], img[src$=".jpeg"]
+  display: block
+  max-height: 440px
+  width: auto
+  height: auto
+
 li
   margin: .3em 0
 
