@@ -8,6 +8,8 @@ permalink: /projects/conditional-access/
 
 **May to Aug 2026 · Market research · Lead**
 
+![Before: old per-user MFA and a new Conditional Access policy clashed. After: one tenant-wide policy, tested and rolled out with no lockouts](/assets/conditional-access-before-after.svg)
+
 ## The problem
 
 At a market research firm whose clients include major national brands, staff got stuck in endless SharePoint sign-in loops and outside vendors couldn't open shared files.
