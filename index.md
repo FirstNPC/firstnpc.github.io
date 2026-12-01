@@ -14,7 +14,7 @@ B.S., University of California, Irvine &nbsp;·&nbsp; [CompTIA A+](https://www.c
 
 - [**Onboarded an acquired healthcare office in two months:**](/projects/office-setup/) rebuilt a spare server (saving over $15,000), built its domain from scratch, and moved computers, patient records, x-rays and email.
 - [**Moved 7 healthcare offices onto one cloud phone system**](/projects/voip-migration/) (3CX and Twilio), keeping every number and fixing chronic dropped calls.
-- **Secured remote access at 8 offices:** staff reach only the apps they need, and servers stay hidden from the internet behind SASE.
+- [**Secured remote access at 8 offices:**](/projects/secure-remote-access/) staff reach only the apps they need, and servers stay hidden from the internet behind SASE.
 - [**Caught a Microsoft 365 account takeover the normal logs missed**](/projects/post-compromise-remediation/) by tracing a stolen login session in the background sign-in logs.
 - [**Cut a cloud server's CPU load from 41% to under 9%**](/projects/aws-server-performance/) by tracing slowdowns to exhausted AWS CPU credits.
 - [**Automated fleet-wide tasks with PowerShell through Syncro RMM:**](/projects/automation/) ransomware sweeps, software rollouts and DNS repairs.
@@ -38,6 +38,7 @@ Work from production environments across healthcare, legal, finance, manufacturi
 
 ### Security and incident response
 
+<div style="display:flex;gap:12px;align-items:center;margin:.75em 0"><a href="/projects/secure-remote-access/" style="flex:none;width:96px;height:72px;border-radius:4px;background:#fbf3e6;color:#a8650f;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;text-decoration:none">Access</a><div><a href="/projects/secure-remote-access/"><strong>Secure remote access for 8 healthcare offices</strong></a><br>Remote billers get only their apps, and the servers stay invisible to the internet.</div></div>
 <div style="display:flex;gap:12px;align-items:center;margin:.75em 0"><a href="/projects/post-compromise-remediation/" style="flex:none"><img src="/assets/post-compromise-remediation/02-interactive-signins.png" alt="" style="width:96px;height:72px;object-fit:cover;margin:0"></a><div><a href="/projects/post-compromise-remediation/"><strong>The Clean Log and the Smoking Gun</strong></a><br>Investigating an AiTM account takeover: what the logs did and did not show.</div></div>
 <div style="display:flex;gap:12px;align-items:center;margin:.75em 0"><a href="/projects/ransomware-response/" style="flex:none;width:96px;height:72px;border-radius:4px;background:#fbf3e6;color:#a8650f;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;text-decoration:none">Incident</a><div><a href="/projects/ransomware-response/"><strong>Ransomware response, food manufacturer</strong></a><br>Found when encryption really started, restored files the same day and swept the fleet.</div></div>
 <div style="display:flex;gap:12px;align-items:center;margin:.75em 0"><a href="/projects/email-compromise/" style="flex:none;width:96px;height:72px;border-radius:4px;background:#fbf3e6;color:#a8650f;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;text-decoration:none">Email</a><div><a href="/projects/email-compromise/"><strong>Business email compromise investigations</strong></a><br>Proved exactly what a mailbox attacker did after a fake invoice was paid.</div></div>
@@ -50,8 +51,6 @@ Work from production environments across healthcare, legal, finance, manufacturi
 <div style="display:flex;gap:12px;align-items:center;margin:.75em 0"><a href="/projects/sharepoint-migration/" style="flex:none;width:96px;height:72px;border-radius:4px;background:#e8f1fb;color:#2f6fb5;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;text-decoration:none">SharePoint</a><div><a href="/projects/sharepoint-migration/"><strong>File server to SharePoint migrations</strong></a><br>Moved a finance office and a 3-office moving company to the cloud with short cutovers.</div></div>
 <div style="display:flex;gap:12px;align-items:center;margin:.75em 0"><a href="/projects/automation/" style="flex:none;width:96px;height:72px;border-radius:4px;background:#e8f1fb;color:#2f6fb5;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;text-decoration:none">Scripts</a><div><a href="/projects/automation/"><strong>Scripts and tooling</strong></a><br>Syncro PowerShell scripts and a Microsoft 365 license cleanup toolkit.</div></div>
 <div style="display:flex;gap:12px;align-items:center;margin:.75em 0"><a href="/projects/backup-recovery/" style="flex:none;width:96px;height:72px;border-radius:4px;background:#e8f1fb;color:#2f6fb5;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;text-decoration:none">Backup</a><div><a href="/projects/backup-recovery/"><strong>Backup and recovery</strong></a><br>Fixed failing backups and pulled years-old email back out of an archive.</div></div>
-
-**In progress:** secure remote access write-up.
 
 ---
 
