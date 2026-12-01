@@ -8,6 +8,8 @@ permalink: /projects/aws-server-performance/
 
 **Oct to Nov 2026 · Legal services · Lead**
 
+![What drained the AWS server credits, what changed, and server load dropping from about 41% to about 8.5%](/assets/aws-cpu-before-after.svg)
+
 ## The problem
 
 A small legal services firm runs its whole office on one Windows server in Amazon's cloud (AWS), and staff work on it through remote desktop. It kept slowing down, and restarting it only helped for a short time. The client wanted the real cause, not more restarts.
