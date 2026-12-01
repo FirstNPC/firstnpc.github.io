@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="900" height="520" fill="#ffffff"/>
+  <text x="40" y="40" font-size="20" font-weight="700" fill="#1f2933">Server rebuild at a glance</text>
+  <text x="40" y="63" font-size="13" fill="#5b6472">Dell PowerEdge T440 · PERC H330 · 8 x 2 TB SAS drives (4 original + 4 added) · Windows Server 2025</text>
+
+  <text x="40" y="102" font-size="14" font-weight="700" fill="#1f2933">RAID 10: four mirrored pairs, striped together</text>
+  <rect x="40" y="114" width="820" height="28" rx="6" fill="#e8f1fb" stroke="#2f6fb5"/>
+  <text x="450" y="133" text-anchor="middle" font-size="12" font-weight="600" fill="#2f6fb5">Data is striped across all four pairs for speed (64 KB stripe)</text>
+  <g font-size="11" fill="#1f2933" text-anchor="middle">
+    <g>
+      <rect x="40" y="154" width="190" height="92" rx="8" fill="#f5f7fa" stroke="#9aa5b1"/>
+      <text x="135" y="172" font-weight="700" font-size="12">Mirror pair 1</text>
+      <rect x="58" y="182" width="70" height="50" rx="5" fill="#eef7ee" stroke="#3f8f4f"/><text x="93" y="211">2 TB</text>
+      <rect x="142" y="182" width="70" height="50" rx="5" fill="#eef7ee" stroke="#3f8f4f"/><text x="177" y="211">2 TB copy</text>
+    </g>
+    <g>
+      <rect x="250" y="154" width="190" height="92" rx="8" fill="#f5f7fa" stroke="#9aa5b1"/>
+      <text x="345" y="172" font-weight="700" font-size="12">Mirror pair 2</text>
+      <rect x="268" y="182" width="70" height="50" rx="5" fill="#eef7ee" stroke="#3f8f4f"/><text x="303" y="211">2 TB</text>
+      <rect x="352" y="182" width="70" height="50" rx="5" fill="#eef7ee" stroke="#3f8f4f"/><text x="387" y="211">2 TB copy</text>
+    </g>
+    <g>
+      <rect x="460" y="154" width="190" height="92" rx="8" fill="#f5f7fa" stroke="#9aa5b1"/>
+      <text x="555" y="172" font-weight="700" font-size="12">Mirror pair 3</text>
+      <rect x="478" y="182" width="70" height="50" rx="5" fill="#eef7ee" stroke="#3f8f4f"/><text x="513" y="211">2 TB</text>
+      <rect x="562" y="182" width="70" height="50" rx="5" fill="#eef7ee" stroke="#3f8f4f"/><text x="597" y="211">2 TB copy</text>
+    </g>
+    <g>
+      <rect x="670" y="154" width="190" height="92" rx="8" fill="#f5f7fa" stroke="#9aa5b1"/>
+      <text x="765" y="172" font-weight="700" font-size="12">Mirror pair 4</text>
+      <rect x="688" y="182" width="70" height="50" rx="5" fill="#eef7ee" stroke="#3f8f4f"/><text x="723" y="211">2 TB</text>
+      <rect x="772" y="182" width="70" height="50" rx="5" fill="#eef7ee" stroke="#3f8f4f"/><text x="807" y="211">2 TB copy</text>
+    </g>
+  </g>
+  <g font-size="13" fill="#1f2933">
+    <text x="40" y="276"><tspan font-weight="700">14.5 TB raw → 7.275 TB usable.</tspan> Survives a drive failure in each pair. Write Through, No Read Ahead (the H330 has no cache).</text>
+  </g>
+
+  <text x="40" y="320" font-size="14" font-weight="700" fill="#1f2933">The build, in order</text>
+  <g font-size="12" fill="#1f2933" text-anchor="middle">
+    <g>
+      <rect x="40" y="334" width="190" height="62" rx="8" fill="#ffffff" stroke="#2f6fb5" stroke-width="1.5"/>
+      <text x="135" y="360" font-weight="600">1. Add 4 drives</text><text x="135" y="379" fill="#3e4c59">4 to 8 total</text>
+    </g>
+    <g>
+      <rect x="250" y="334" width="190" height="62" rx="8" fill="#ffffff" stroke="#2f6fb5" stroke-width="1.5"/>
+      <text x="345" y="360" font-weight="600">2. Clear the old RAID</text><text x="345" y="379" fill="#3e4c59">PERC Clear Configuration</text>
+    </g>
+    <g>
+      <rect x="460" y="334" width="190" height="62" rx="8" fill="#ffffff" stroke="#2f6fb5" stroke-width="1.5"/>
+      <text x="555" y="360" font-weight="600">3. Convert new disks</text><text x="555" y="379" fill="#3e4c59">Non-RAID to RAID capable</text>
+    </g>
+    <g>
+      <rect x="670" y="334" width="190" height="62" rx="8" fill="#ffffff" stroke="#2f6fb5" stroke-width="1.5"/>
+      <text x="765" y="360" font-weight="600">4. Create RAID 10</text><text x="765" y="379" fill="#3e4c59">Virtual disk "DATA"</text>
+    </g>
+    <g>
+      <rect x="145" y="420" width="190" height="62" rx="8" fill="#ffffff" stroke="#3f8f4f" stroke-width="1.5"/>
+      <text x="240" y="446" font-weight="600">5. Boot from USB</text><text x="240" y="465" fill="#3e4c59">UEFI, Secure Boot on</text>
+    </g>
+    <g>
+      <rect x="355" y="420" width="190" height="62" rx="8" fill="#ffffff" stroke="#3f8f4f" stroke-width="1.5"/>
+      <text x="450" y="446" font-weight="600">6. Install Server 2025</text><text x="450" y="465" fill="#3e4c59">Standard, Desktop Experience</text>
+    </g>
+    <g>
+      <rect x="565" y="420" width="190" height="62" rx="8" fill="#ffffff" stroke="#3f8f4f" stroke-width="1.5"/>
+      <text x="660" y="446" font-weight="600">7. Verify</text><text x="660" y="465" fill="#3e4c59">Updates and activation</text>
+    </g>
+  </g>
+  <g stroke="#5b6472" stroke-width="2" fill="none">
+    <line x1="230" y1="365" x2="250" y2="365"/><line x1="440" y1="365" x2="460" y2="365"/><line x1="650" y1="365" x2="670" y2="365"/>
+    <path d="M765 396 V408 H240 V420"/>
+    <line x1="335" y1="451" x2="355" y2="451"/><line x1="545" y1="451" x2="565" y2="451"/>
+  </g>
+</svg>
