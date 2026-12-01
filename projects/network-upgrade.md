@@ -16,6 +16,12 @@ One of the group's healthcare offices ran on a crowded network closet with an ol
 - **Jun 2026, planning:** Mapped the closet before the switch upgrade: 24 of 29 patch ports in use, 4 free ports on the gateway, and the old 48-port switch with no PoE. Planned to move the shelf, PDU and gateway up one rack unit to make room for the new switch.
 - **Jun 2026, upgrade:** A teammate then installed the new UniFi USW Pro 24 PoE under the Dream Machine SE gateway. The office now runs on the gateway, the 24-port PoE switch and three UniFi access points, and connects to a second network cabinet on the third floor.
 
+## Why it mattered
+
+- **PoE (Power over Ethernet)** lets one switch power desk phones and Wi-Fi access points through the network cable, instead of a separate power adapter for every device. The old 48-port switch couldn't do that.
+- **A rack power strip** replaces loose power bricks and extension cords, which makes the closet safer and easier to work in.
+- **Mapping the closet first** showed what was actually in use (24 of 29 patch ports, 4 free gateway ports), so the new switch could be sized and placed from facts instead of guesses.
+
 ## Before
 
 ![Old 48-port switch with tangled cabling](/assets/2025-08-08_network-upgrade_healthcare-office-a_old-48port-switch-cabling.jpg)
