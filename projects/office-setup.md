@@ -10,9 +10,11 @@ permalink: /projects/office-setup/
 
 A healthcare group with 7 offices bought an 8th that was set up nothing like the others. Its 13 PCs had no central logins, patient records and x-rays ran on different software from the rest of the group, and email ran on GoDaddy's resold version of Microsoft 365. I did nearly all of the work to bring it onto the group's standards in about two months.
 
+![Cost comparison: Dell quoted $16,986 for a new server; reusing a spare Dell PowerEdge T440 cost $1,556, saving over $15,000](/assets/server-cost-comparison.svg)
+
 ## What I did
 
-- **Reused a spare server instead of buying new.** New servers cost far more in 2026 because of a global memory shortage: AI data centers were buying up memory chips, and [server memory prices roughly doubled in early 2026](https://www.theregister.com/2026/02/02/dram_prices_expected_to_double/){:target="_blank"}. Dell quoted **$16,986** for a new server. Instead, I took a Dell PowerEdge T440 freed up by another office's server upgrade, researched compatible parts, and bought four hard drives with drive carriers plus a Windows Server license for **$1,556** total, saving over $15,000. I installed the drives, set them up on the Dell PERC RAID controller and confirmed Windows Server support.
+- **Reused a spare server instead of buying new,** saving over $15,000 during a 2026 memory shortage that [roughly doubled server memory prices](https://www.theregister.com/2026/02/02/dram_prices_expected_to_double/){:target="_blank"}. See the comparison above.
 - **Built a new Active Directory domain from scratch** on that server, modeled on another site's design.
 - **Moved the PCs onto the domain without disrupting staff.** I audited all 13 PCs with read-only Syncro scripts, joined 12 to the domain, and migrated each user's profile so they kept their desktop and files. Shared drives map through Group Policy.
 - **Converted patient records and x-rays** to the group's systems. Staff took x-rays in the new system on day one while old images converted in the background.
@@ -22,6 +24,13 @@ A healthcare group with 7 offices bought an 8th that was set up nothing like the
 ## The problem we hit: freeing up the spare server
 
 **Sep 2026 · Led the same-day recovery**
+
+Wiping the spare at its old office left that office with no working domain controller. Here's what broke and how I fixed it the same day.
+
+![Diagram: the wiped server and the idle second server left the office with no working domain controller, then six recovery steps fixed it the same day](/assets/dc-outage-diagram.svg)
+
+<details markdown="1">
+<summary><strong>Full technical walkthrough</strong> (root cause, commands, verification, lessons)</summary>
 
 The spare server had been one of two domain controllers at the office it came from. When it was wiped to be rebuilt for the new office, that office lost every login, its Group Policy and its mapped drives for patient images and x-rays. The x-ray software went slow, then couldn't connect.
 
@@ -47,6 +56,8 @@ The spare server had been one of two domain controllers at the office it came fr
 - Back up every Group Policy first with `Backup-GPO -All`.
 - Update DHCP and any hard-coded DNS before the old server goes offline.
 - Keep at least two healthy domain controllers per domain.
+
+</details>
 
 ## Result
 
