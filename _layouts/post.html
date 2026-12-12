@@ -1,23 +1,19 @@
 ---
 layout: default
 ---
-
-<article>
-  {% include meta.html post=page %}
+<article class="fnpc-article">
+  <header class="fnpc-post-header">
+    <h1>{{ page.title }}</h1>
+    {%- if page.date %}
+    <time class="fnpc-post-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: site.date_format }}</time>
+    {%- endif %}
+  </header>
   {{ content }}
-  {% if site.comments.isso_domain or site.comments.disqus_shortname %}
-    <hr>
-    {% if site.comments.isso_domain %}<div id="isso-thread"></div>{% endif %}
-    {% if site.comments.disqus_shortname %}<div id="disqus_thread"></div>{% endif %}
-    <noscript>Please enable JavaScript to view comments.</noscript>
-  {% endif %}
 </article>
 
-{% unless site.show_minimal or site.footer  %}
 {% if page.next.url or page.previous.url %}
-<footer class="nowrap {% if site.show_frame %}dark{% else %}smooth{% endif %}">
-  {% if page.next.url %}<a href="{{ page.next.url | relative_url }}">« {{ page.next.title }}</a> {% endif %}
-  {% if page.previous.url %} <a href="{{ page.previous.url | relative_url }}">{{ page.previous.title }} »</a>{% endif %}
-</footer>
+<nav class="fnpc-post-nav" aria-label="More posts">
+  {% if page.previous.url %}<a href="{{ page.previous.url | relative_url }}">‹ {{ page.previous.title }}</a>{% endif %}
+  {% if page.next.url %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} ›</a>{% endif %}
+</nav>
 {% endif %}
-{% endunless %}

@@ -46,73 +46,73 @@ Before the spare could run the new office, it needed more storage and a clean, d
 
 **1. Boot and BIOS checks**
 
-<div class="shots">
-<a class="shot" href="/assets/server-rebuild-01-post-boot.jpg" target="_blank"><img src="/assets/server-rebuild-01-post-boot.jpg" alt="Power on, enter System Setup" loading="lazy"><span>Power on, enter System Setup</span></a>
-<a class="shot" href="/assets/server-rebuild-04-system-setup-menu.jpg" target="_blank"><img src="/assets/server-rebuild-04-system-setup-menu.jpg" alt="System Setup main menu" loading="lazy"><span>System Setup main menu</span></a>
-<a class="shot" href="/assets/server-rebuild-05-system-bios-settings.jpg" target="_blank"><img src="/assets/server-rebuild-05-system-bios-settings.jpg" alt="System BIOS settings" loading="lazy"><span>System BIOS settings</span></a>
-<a class="shot" href="/assets/server-rebuild-06-system-security-partial.jpg" target="_blank"><img src="/assets/server-rebuild-06-system-security-partial.jpg" alt="System Security options" loading="lazy"><span>System Security options</span></a>
-<a class="shot" href="/assets/server-rebuild-07-secure-boot-settings-partial.jpg" target="_blank"><img src="/assets/server-rebuild-07-secure-boot-settings-partial.jpg" alt="Secure Boot on, Deployed Mode" loading="lazy"><span>Secure Boot on, Deployed Mode</span></a>
-<a class="shot" href="/assets/server-rebuild-08-secure-boot-warning-partial.jpg" target="_blank"><img src="/assets/server-rebuild-08-secure-boot-warning-partial.jpg" alt="Warning: setup password recommended" loading="lazy"><span>Warning: setup password recommended</span></a>
+<div class="fnpc-shots">
+<a class="fnpc-shot" href="/assets/server-rebuild-01-post-boot.jpg" target="_blank"><img src="/assets/server-rebuild-01-post-boot.jpg" alt="Power on, enter System Setup" loading="lazy"><span>Power on, enter System Setup</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-04-system-setup-menu.jpg" target="_blank"><img src="/assets/server-rebuild-04-system-setup-menu.jpg" alt="System Setup main menu" loading="lazy"><span>System Setup main menu</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-05-system-bios-settings.jpg" target="_blank"><img src="/assets/server-rebuild-05-system-bios-settings.jpg" alt="System BIOS settings" loading="lazy"><span>System BIOS settings</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-06-system-security-partial.jpg" target="_blank"><img src="/assets/server-rebuild-06-system-security-partial.jpg" alt="System Security options" loading="lazy"><span>System Security options</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-07-secure-boot-settings-partial.jpg" target="_blank"><img src="/assets/server-rebuild-07-secure-boot-settings-partial.jpg" alt="Secure Boot on, Deployed Mode" loading="lazy"><span>Secure Boot on, Deployed Mode</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-08-secure-boot-warning-partial.jpg" target="_blank"><img src="/assets/server-rebuild-08-secure-boot-warning-partial.jpg" alt="Warning: setup password recommended" loading="lazy"><span>Warning: setup password recommended</span></a>
 </div>
 
 **2. Clear the old array and prep the new disks**
 
-<div class="shots">
-<a class="shot" href="/assets/server-rebuild-09-device-settings.jpg" target="_blank"><img src="/assets/server-rebuild-09-device-settings.jpg" alt="Open the RAID controller" loading="lazy"><span>Open the RAID controller</span></a>
-<a class="shot" href="/assets/server-rebuild-10-perc-main-menu.jpg" target="_blank"><img src="/assets/server-rebuild-10-perc-main-menu.jpg" alt="PERC H330 main menu" loading="lazy"><span>PERC H330 main menu</span></a>
-<a class="shot" href="/assets/server-rebuild-11-perc-clear-config-select.jpg" target="_blank"><img src="/assets/server-rebuild-11-perc-clear-config-select.jpg" alt="Select Clear Configuration" loading="lazy"><span>Select Clear Configuration</span></a>
-<a class="shot" href="/assets/server-rebuild-12-perc-clear-config-confirm.jpg" target="_blank"><img src="/assets/server-rebuild-12-perc-clear-config-confirm.jpg" alt="Confirm the wipe" loading="lazy"><span>Confirm the wipe</span></a>
-<a class="shot" href="/assets/server-rebuild-13-perc-clear-config-success.jpg" target="_blank"><img src="/assets/server-rebuild-13-perc-clear-config-success.jpg" alt="Old configuration cleared" loading="lazy"><span>Old configuration cleared</span></a>
-<a class="shot" href="/assets/server-rebuild-14-perc-config-management.jpg" target="_blank"><img src="/assets/server-rebuild-14-perc-config-management.jpg" alt="Configuration Management" loading="lazy"><span>Configuration Management</span></a>
-<a class="shot" href="/assets/server-rebuild-15-perc-convert-to-raid-capable.jpg" target="_blank"><img src="/assets/server-rebuild-15-perc-convert-to-raid-capable.jpg" alt="4 new disks flagged non-RAID" loading="lazy"><span>4 new disks flagged non-RAID</span></a>
-<a class="shot" href="/assets/server-rebuild-16-perc-convert-warning.jpg" target="_blank"><img src="/assets/server-rebuild-16-perc-convert-warning.jpg" alt="Convert to RAID capable" loading="lazy"><span>Convert to RAID capable</span></a>
+<div class="fnpc-shots">
+<a class="fnpc-shot" href="/assets/server-rebuild-09-device-settings.jpg" target="_blank"><img src="/assets/server-rebuild-09-device-settings.jpg" alt="Open the RAID controller" loading="lazy"><span>Open the RAID controller</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-10-perc-main-menu.jpg" target="_blank"><img src="/assets/server-rebuild-10-perc-main-menu.jpg" alt="PERC H330 main menu" loading="lazy"><span>PERC H330 main menu</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-11-perc-clear-config-select.jpg" target="_blank"><img src="/assets/server-rebuild-11-perc-clear-config-select.jpg" alt="Select Clear Configuration" loading="lazy"><span>Select Clear Configuration</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-12-perc-clear-config-confirm.jpg" target="_blank"><img src="/assets/server-rebuild-12-perc-clear-config-confirm.jpg" alt="Confirm the wipe" loading="lazy"><span>Confirm the wipe</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-13-perc-clear-config-success.jpg" target="_blank"><img src="/assets/server-rebuild-13-perc-clear-config-success.jpg" alt="Old configuration cleared" loading="lazy"><span>Old configuration cleared</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-14-perc-config-management.jpg" target="_blank"><img src="/assets/server-rebuild-14-perc-config-management.jpg" alt="Configuration Management" loading="lazy"><span>Configuration Management</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-15-perc-convert-to-raid-capable.jpg" target="_blank"><img src="/assets/server-rebuild-15-perc-convert-to-raid-capable.jpg" alt="4 new disks flagged non-RAID" loading="lazy"><span>4 new disks flagged non-RAID</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-16-perc-convert-warning.jpg" target="_blank"><img src="/assets/server-rebuild-16-perc-convert-warning.jpg" alt="Convert to RAID capable" loading="lazy"><span>Convert to RAID capable</span></a>
 </div>
 
 **3. Build the RAID 10 virtual disk**
 
-<div class="shots">
-<a class="shot" href="/assets/server-rebuild-18-perc-create-virtual-disk.jpg" target="_blank"><img src="/assets/server-rebuild-18-perc-create-virtual-disk.jpg" alt="Create Virtual Disk" loading="lazy"><span>Create Virtual Disk</span></a>
-<a class="shot" href="/assets/server-rebuild-19-perc-create-vd-form.jpg" target="_blank"><img src="/assets/server-rebuild-19-perc-create-vd-form.jpg" alt="The default is RAID 0" loading="lazy"><span>The default is RAID 0</span></a>
-<a class="shot" href="/assets/server-rebuild-20-perc-raid-level-dropdown.jpg" target="_blank"><img src="/assets/server-rebuild-20-perc-raid-level-dropdown.jpg" alt="Choose RAID 10" loading="lazy"><span>Choose RAID 10</span></a>
-<a class="shot" href="/assets/server-rebuild-21-perc-raid10-selected.jpg" target="_blank"><img src="/assets/server-rebuild-21-perc-raid10-selected.jpg" alt="RAID 10 selected" loading="lazy"><span>RAID 10 selected</span></a>
-<a class="shot" href="/assets/server-rebuild-22-perc-select-physical-disks.jpg" target="_blank"><img src="/assets/server-rebuild-22-perc-select-physical-disks.jpg" alt="8 disks listed, none chosen" loading="lazy"><span>8 disks listed, none chosen</span></a>
-<a class="shot" href="/assets/server-rebuild-23-perc-all-disks-checked.jpg" target="_blank"><img src="/assets/server-rebuild-23-perc-all-disks-checked.jpg" alt="All 8 checked" loading="lazy"><span>All 8 checked</span></a>
-<a class="shot" href="/assets/server-rebuild-24-perc-apply-changes-partial.jpg" target="_blank"><img src="/assets/server-rebuild-24-perc-apply-changes-partial.jpg" alt="Apply changes" loading="lazy"><span>Apply changes</span></a>
-<a class="shot" href="/assets/server-rebuild-25-perc-vd-name-size-partial.jpg" target="_blank"><img src="/assets/server-rebuild-25-perc-vd-name-size-partial.jpg" alt="Name DATA, 7.275 TB" loading="lazy"><span>Name DATA, 7.275 TB</span></a>
-<a class="shot" href="/assets/server-rebuild-26-perc-create-vd-button.jpg" target="_blank"><img src="/assets/server-rebuild-26-perc-create-vd-button.jpg" alt="Create Virtual Disk" loading="lazy"><span>Create Virtual Disk</span></a>
-<a class="shot" href="/assets/server-rebuild-27-perc-data-loss-warning.jpg" target="_blank"><img src="/assets/server-rebuild-27-perc-data-loss-warning.jpg" alt="Final warning before creating" loading="lazy"><span>Final warning before creating</span></a>
+<div class="fnpc-shots">
+<a class="fnpc-shot" href="/assets/server-rebuild-18-perc-create-virtual-disk.jpg" target="_blank"><img src="/assets/server-rebuild-18-perc-create-virtual-disk.jpg" alt="Create Virtual Disk" loading="lazy"><span>Create Virtual Disk</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-19-perc-create-vd-form.jpg" target="_blank"><img src="/assets/server-rebuild-19-perc-create-vd-form.jpg" alt="The default is RAID 0" loading="lazy"><span>The default is RAID 0</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-20-perc-raid-level-dropdown.jpg" target="_blank"><img src="/assets/server-rebuild-20-perc-raid-level-dropdown.jpg" alt="Choose RAID 10" loading="lazy"><span>Choose RAID 10</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-21-perc-raid10-selected.jpg" target="_blank"><img src="/assets/server-rebuild-21-perc-raid10-selected.jpg" alt="RAID 10 selected" loading="lazy"><span>RAID 10 selected</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-22-perc-select-physical-disks.jpg" target="_blank"><img src="/assets/server-rebuild-22-perc-select-physical-disks.jpg" alt="8 disks listed, none chosen" loading="lazy"><span>8 disks listed, none chosen</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-23-perc-all-disks-checked.jpg" target="_blank"><img src="/assets/server-rebuild-23-perc-all-disks-checked.jpg" alt="All 8 checked" loading="lazy"><span>All 8 checked</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-24-perc-apply-changes-partial.jpg" target="_blank"><img src="/assets/server-rebuild-24-perc-apply-changes-partial.jpg" alt="Apply changes" loading="lazy"><span>Apply changes</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-25-perc-vd-name-size-partial.jpg" target="_blank"><img src="/assets/server-rebuild-25-perc-vd-name-size-partial.jpg" alt="Name DATA, 7.275 TB" loading="lazy"><span>Name DATA, 7.275 TB</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-26-perc-create-vd-button.jpg" target="_blank"><img src="/assets/server-rebuild-26-perc-create-vd-button.jpg" alt="Create Virtual Disk" loading="lazy"><span>Create Virtual Disk</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-27-perc-data-loss-warning.jpg" target="_blank"><img src="/assets/server-rebuild-27-perc-data-loss-warning.jpg" alt="Final warning before creating" loading="lazy"><span>Final warning before creating</span></a>
 </div>
 
 **4. Boot the installer**
 
-<div class="shots">
-<a class="shot" href="/assets/server-rebuild-02-boot-manager-partial.jpg" target="_blank"><img src="/assets/server-rebuild-02-boot-manager-partial.jpg" alt="Boot Manager" loading="lazy"><span>Boot Manager</span></a>
-<a class="shot" href="/assets/server-rebuild-03-uefi-boot-menu-partial.jpg" target="_blank"><img src="/assets/server-rebuild-03-uefi-boot-menu-partial.jpg" alt="Pick the USB installer from the UEFI menu" loading="lazy"><span>Pick the USB installer from the UEFI menu</span></a>
+<div class="fnpc-shots">
+<a class="fnpc-shot" href="/assets/server-rebuild-02-boot-manager-partial.jpg" target="_blank"><img src="/assets/server-rebuild-02-boot-manager-partial.jpg" alt="Boot Manager" loading="lazy"><span>Boot Manager</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-03-uefi-boot-menu-partial.jpg" target="_blank"><img src="/assets/server-rebuild-03-uefi-boot-menu-partial.jpg" alt="Pick the USB installer from the UEFI menu" loading="lazy"><span>Pick the USB installer from the UEFI menu</span></a>
 </div>
 
 **5. Install Windows Server 2025**
 
-<div class="shots">
-<a class="shot" href="/assets/server-rebuild-28-win-getting-ready.jpg" target="_blank"><img src="/assets/server-rebuild-28-win-getting-ready.jpg" alt="Setup starts" loading="lazy"><span>Setup starts</span></a>
-<a class="shot" href="/assets/server-rebuild-29-win-language.jpg" target="_blank"><img src="/assets/server-rebuild-29-win-language.jpg" alt="Language" loading="lazy"><span>Language</span></a>
-<a class="shot" href="/assets/server-rebuild-30-win-keyboard.jpg" target="_blank"><img src="/assets/server-rebuild-30-win-keyboard.jpg" alt="Keyboard" loading="lazy"><span>Keyboard</span></a>
-<a class="shot" href="/assets/server-rebuild-31-win-setup-option-partial.jpg" target="_blank"><img src="/assets/server-rebuild-31-win-setup-option-partial.jpg" alt="Install Windows Server" loading="lazy"><span>Install Windows Server</span></a>
-<a class="shot" href="/assets/server-rebuild-32-win-select-image-partial.jpg" target="_blank"><img src="/assets/server-rebuild-32-win-select-image-partial.jpg" alt="Image list" loading="lazy"><span>Image list</span></a>
-<a class="shot" href="/assets/server-rebuild-33-win-select-image-desktop-partial.jpg" target="_blank"><img src="/assets/server-rebuild-33-win-select-image-desktop-partial.jpg" alt="Standard, Desktop Experience" loading="lazy"><span>Standard, Desktop Experience</span></a>
-<a class="shot" href="/assets/server-rebuild-34-win-select-location.jpg" target="_blank"><img src="/assets/server-rebuild-34-win-select-location.jpg" alt="OS on a 540 GB partition" loading="lazy"><span>OS on a 540 GB partition</span></a>
-<a class="shot" href="/assets/server-rebuild-35-win-ready-to-install.jpg" target="_blank"><img src="/assets/server-rebuild-35-win-ready-to-install.jpg" alt="Ready to install" loading="lazy"><span>Ready to install</span></a>
-<a class="shot" href="/assets/server-rebuild-36-win-installing-8pct.jpg" target="_blank"><img src="/assets/server-rebuild-36-win-installing-8pct.jpg" alt="Installing" loading="lazy"><span>Installing</span></a>
-<a class="shot" href="/assets/server-rebuild-37-win-installing-33pct.jpg" target="_blank"><img src="/assets/server-rebuild-37-win-installing-33pct.jpg" alt="Reboots a few times" loading="lazy"><span>Reboots a few times</span></a>
-<a class="shot" href="/assets/server-rebuild-38-win-customize-admin.jpg" target="_blank"><img src="/assets/server-rebuild-38-win-customize-admin.jpg" alt="Set the local Administrator password" loading="lazy"><span>Set the local Administrator password</span></a>
-<a class="shot" href="/assets/server-rebuild-39-win-diagnostic-optional.jpg" target="_blank"><img src="/assets/server-rebuild-39-win-diagnostic-optional.jpg" alt="Diagnostic data choice" loading="lazy"><span>Diagnostic data choice</span></a>
+<div class="fnpc-shots">
+<a class="fnpc-shot" href="/assets/server-rebuild-28-win-getting-ready.jpg" target="_blank"><img src="/assets/server-rebuild-28-win-getting-ready.jpg" alt="Setup starts" loading="lazy"><span>Setup starts</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-29-win-language.jpg" target="_blank"><img src="/assets/server-rebuild-29-win-language.jpg" alt="Language" loading="lazy"><span>Language</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-30-win-keyboard.jpg" target="_blank"><img src="/assets/server-rebuild-30-win-keyboard.jpg" alt="Keyboard" loading="lazy"><span>Keyboard</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-31-win-setup-option-partial.jpg" target="_blank"><img src="/assets/server-rebuild-31-win-setup-option-partial.jpg" alt="Install Windows Server" loading="lazy"><span>Install Windows Server</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-32-win-select-image-partial.jpg" target="_blank"><img src="/assets/server-rebuild-32-win-select-image-partial.jpg" alt="Image list" loading="lazy"><span>Image list</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-33-win-select-image-desktop-partial.jpg" target="_blank"><img src="/assets/server-rebuild-33-win-select-image-desktop-partial.jpg" alt="Standard, Desktop Experience" loading="lazy"><span>Standard, Desktop Experience</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-34-win-select-location.jpg" target="_blank"><img src="/assets/server-rebuild-34-win-select-location.jpg" alt="OS on a 540 GB partition" loading="lazy"><span>OS on a 540 GB partition</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-35-win-ready-to-install.jpg" target="_blank"><img src="/assets/server-rebuild-35-win-ready-to-install.jpg" alt="Ready to install" loading="lazy"><span>Ready to install</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-36-win-installing-8pct.jpg" target="_blank"><img src="/assets/server-rebuild-36-win-installing-8pct.jpg" alt="Installing" loading="lazy"><span>Installing</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-37-win-installing-33pct.jpg" target="_blank"><img src="/assets/server-rebuild-37-win-installing-33pct.jpg" alt="Reboots a few times" loading="lazy"><span>Reboots a few times</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-38-win-customize-admin.jpg" target="_blank"><img src="/assets/server-rebuild-38-win-customize-admin.jpg" alt="Set the local Administrator password" loading="lazy"><span>Set the local Administrator password</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-39-win-diagnostic-optional.jpg" target="_blank"><img src="/assets/server-rebuild-39-win-diagnostic-optional.jpg" alt="Diagnostic data choice" loading="lazy"><span>Diagnostic data choice</span></a>
 </div>
 
 **6. Verify**
 
-<div class="shots">
-<a class="shot" href="/assets/server-rebuild-41-win-desktop.jpg" target="_blank"><img src="/assets/server-rebuild-41-win-desktop.jpg" alt="First sign-in" loading="lazy"><span>First sign-in</span></a>
-<a class="shot" href="/assets/server-rebuild-42-win-settings-system.jpg" target="_blank"><img src="/assets/server-rebuild-42-win-settings-system.jpg" alt="Windows Update: up to date" loading="lazy"><span>Windows Update: up to date</span></a>
-<a class="shot" href="/assets/server-rebuild-44-win-activation-partial.jpg" target="_blank"><img src="/assets/server-rebuild-44-win-activation-partial.jpg" alt="Activation state: Active" loading="lazy"><span>Activation state: Active</span></a>
+<div class="fnpc-shots">
+<a class="fnpc-shot" href="/assets/server-rebuild-41-win-desktop.jpg" target="_blank"><img src="/assets/server-rebuild-41-win-desktop.jpg" alt="First sign-in" loading="lazy"><span>First sign-in</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-42-win-settings-system.jpg" target="_blank"><img src="/assets/server-rebuild-42-win-settings-system.jpg" alt="Windows Update: up to date" loading="lazy"><span>Windows Update: up to date</span></a>
+<a class="fnpc-shot" href="/assets/server-rebuild-44-win-activation-partial.jpg" target="_blank"><img src="/assets/server-rebuild-44-win-activation-partial.jpg" alt="Activation state: Active" loading="lazy"><span>Activation state: Active</span></a>
 </div>
 
 </details>

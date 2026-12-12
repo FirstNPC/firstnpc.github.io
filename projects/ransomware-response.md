@@ -30,13 +30,13 @@ Overnight on Oct 28, ransomware encrypted a food manufacturer's 3 servers and ab
 
 ## Screens
 
-<div class="shots">
-<a class="shot" href="/assets/ransomware-03-library-restore-picker.jpg" target="_blank"><img src="/assets/ransomware-03-library-restore-picker.jpg" alt="Library restore page: one tall spike on the day of the attack" loading="lazy"><span>Library restore: the attack shows as one spike</span></a>
-<a class="shot" href="/assets/ransomware-04-library-restored.jpg" target="_blank"><img src="/assets/ransomware-04-library-restored.jpg" alt="Production library restore complete" loading="lazy"><span>Production library restored</span></a>
-<a class="shot" href="/assets/ransomware-01-onedrive-restore-picker.jpg" target="_blank"><img src="/assets/ransomware-01-onedrive-restore-picker.jpg" alt="A user's OneDrive restore page: all the damage on one day" loading="lazy"><span>A user's OneDrive: all the damage on one day</span></a>
-<a class="shot" href="/assets/ransomware-02-onedrive-restored.jpg" target="_blank"><img src="/assets/ransomware-02-onedrive-restored.jpg" alt="OneDrive restore complete" loading="lazy"><span>OneDrive restored</span></a>
-<a class="shot" href="/assets/ransomware-05-extortion-sender-block.jpg" target="_blank"><img src="/assets/ransomware-05-extortion-sender-block.jpg" alt="Extortion sender domains blocked in Microsoft Defender" loading="lazy"><span>Extortion sender domains blocked</span></a>
-<a class="shot" href="/assets/ransomware-06-ransom-note-redacted.jpg" target="_blank"><img src="/assets/ransomware-06-ransom-note-redacted.jpg" alt="The ransom note with its links and keys blurred" loading="lazy"><span>The ransom note (links and keys blurred)</span></a>
+<div class="fnpc-shots">
+<a class="fnpc-shot" href="/assets/ransomware-03-library-restore-picker.jpg" target="_blank"><img src="/assets/ransomware-03-library-restore-picker.jpg" alt="Library restore page: one tall spike on the day of the attack" loading="lazy"><span>Library restore: the attack shows as one spike</span></a>
+<a class="fnpc-shot" href="/assets/ransomware-04-library-restored.jpg" target="_blank"><img src="/assets/ransomware-04-library-restored.jpg" alt="Production library restore complete" loading="lazy"><span>Production library restored</span></a>
+<a class="fnpc-shot" href="/assets/ransomware-01-onedrive-restore-picker.jpg" target="_blank"><img src="/assets/ransomware-01-onedrive-restore-picker.jpg" alt="A user's OneDrive restore page: all the damage on one day" loading="lazy"><span>A user's OneDrive: all the damage on one day</span></a>
+<a class="fnpc-shot" href="/assets/ransomware-02-onedrive-restored.jpg" target="_blank"><img src="/assets/ransomware-02-onedrive-restored.jpg" alt="OneDrive restore complete" loading="lazy"><span>OneDrive restored</span></a>
+<a class="fnpc-shot" href="/assets/ransomware-05-extortion-sender-block.jpg" target="_blank"><img src="/assets/ransomware-05-extortion-sender-block.jpg" alt="Extortion sender domains blocked in Microsoft Defender" loading="lazy"><span>Extortion sender domains blocked</span></a>
+<a class="fnpc-shot" href="/assets/ransomware-06-ransom-note-redacted.jpg" target="_blank"><img src="/assets/ransomware-06-ransom-note-redacted.jpg" alt="The ransom note with its links and keys blurred" loading="lazy"><span>The ransom note (links and keys blurred)</span></a>
 </div>
 
 ## Key decisions

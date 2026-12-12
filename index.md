@@ -26,7 +26,7 @@ B.S., University of California, Irvine &nbsp;·&nbsp; [CompTIA A+](https://www.c
 Work from production environments across healthcare, legal, finance, manufacturing and other small businesses, with client details removed.
 
 [Short on time? See every project at a glance](/tldr/)
-{:.button}
+{:.fnpc-button}
 
 ### Infrastructure and networking
 
