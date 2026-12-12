@@ -12,6 +12,9 @@ show_frame: true
 show_sidebar: false
 show_minimal: false
 
+# Fingerprint: unique site ID written as an HTML comment in every page
+fingerprint_id: "c11045f1-73e9-4798-a6e3-294e67dbe364"
+
 # Menu (icons: https://fontawesome.com/v5/icons/)
 navigation:
   - {file: "tldr.md", title: "TLDR"}

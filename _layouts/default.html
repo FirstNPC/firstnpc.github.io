@@ -1,23 +1,36 @@
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: site.lang }}">
+<!-- fnpc-id: {{ site.fingerprint_id }} -->
 
 {% include head.html %}
 
-<header class="hover smooth">
-  {% unless site.show_minimal and site.navigation and site.external %}
-    <h1 {% if site.navigation and site.external %}class="full"{% endif %}><a href="{{ "/" | relative_url }}">{{ site.title | escape }}</a></h1>
-  {% endunless %}
-  {% include menu.html menu=site.navigation %}
-  {% include menu.html menu=site.external %}
+<header class="fnpc-nav">
+  <a class="fnpc-nav-brand" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
+  <nav class="fnpc-nav-links" aria-label="Primary">
+    {%- for item in site.navigation -%}
+      {%- assign node = site.pages | where: "name", item.file | first -%}
+      {%- assign url = item.url | default: node.url -%}
+      {%- assign title = item.title | default: node.title -%}
+      <a href="{{ url | relative_url }}"{% if url == page.url %} aria-current="page"{% endif %}>{{ title }}</a>
+    {%- endfor -%}
+  </nav>
+  <nav class="fnpc-nav-icons" aria-label="Contact">
+    {%- for item in site.external -%}
+      <a href="{{ item.url }}" title="{{ item.title }}" aria-label="{{ item.title }}">
+        <svg aria-hidden="true" width="1em" height="1em"><use xlink:href="{{ "/assets/fontawesome/icons.svg" | relative_url }}#{{ item.icon }}"></use></svg>
+      </a>
+    {%- endfor -%}
+  </nav>
 </header>
 
 {{ content }}
 
-{%- if site.footer -%}
 <footer class="hover">
+  {%- if site.footer %}
   <div>{{ site.description }}</div>
   {% include menu.html menu=site.footer %}
+  {%- endif %}
+  <div class="fnpc-legal">© 2026 Daniel Youn. All rights reserved.</div>
 </footer>
-{%- endif -%}
 
 </html>
