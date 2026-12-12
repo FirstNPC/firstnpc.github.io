@@ -543,30 +543,3 @@ a.fnpc-pill:active { transform: scale(.95); }
   .fnpc-main { padding: 0; }
   a { color: inherit; }
 }
-
-/* ---------- Project rows (homepage Field Projects) ---------- */
-
-.fnpc-rows {
-  display: flex;
-  flex-direction: column;
-  gap: var(--fnpc-s-sm);
-  margin: var(--fnpc-s-md) 0 var(--fnpc-s-xxl);
-}
-
-.fnpc-rows > div {
-  margin: 0 !important; // overrides the rows' inline margin; spacing comes from the gap
-  padding: var(--fnpc-s-sm);
-  background: var(--fnpc-canvas);
-  border: 1px solid var(--fnpc-hairline);
-  border-radius: var(--fnpc-r-lg);
-  transition: border-color .2s;
-}
-
-.fnpc-rows > div:hover { border-color: var(--fnpc-chip); }
-
-// Thumbnails and label tiles: match the 8px inline-image radius
-.fnpc-rows > div > a:first-child {
-  border-radius: var(--fnpc-r-sm) !important;
-  overflow: hidden;
-}
-.fnpc-article .fnpc-rows img { display: block; border-radius: var(--fnpc-r-sm); }
