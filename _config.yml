@@ -6,10 +6,13 @@ lang: "en"
 excerpt_separator: "\n\n\n"
 date_format: "%B %d, %Y"
 
-# Fingerprint: unique site ID written as an HTML comment in every page
-fingerprint_id: "c11045f1-73e9-4798-a6e3-294e67dbe364"
+# Layout
+show_excerpts: false
+show_frame: true
+show_sidebar: false
+show_minimal: false
 
-# Menu (icons: ids in assets/fontawesome/icons.svg)
+# Menu (icons: https://fontawesome.com/v5/icons/)
 navigation:
   - {file: "tldr.md", title: "TLDR"}
   - {file: "README.md", title: "About"}
@@ -20,13 +23,9 @@ external:
   - {title: Github, icon: github, url: "https://github.com/FirstNPC"}
   - {title: LinkedIn, icon: linkedin-in, url: "https://www.linkedin.com/in/djyoun/"}
 
+comments:
+  # disqus_shortname: ""
+  # isso_domain: ""
+
 plugins:
   - jekyll-feed
-
-exclude:
-  - DESIGN.md
-  - Gemfile
-  - Gemfile.lock
-  - node_modules
-  - vendor
-  - .jekyll-cache
